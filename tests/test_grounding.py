@@ -61,12 +61,35 @@ class Grounding(unittest.TestCase):
 
     def test_live_plan_takes_precedence_for_current_org(self):
         data = context(
-            'Сколько МиБ допускается для файла на нашем текущем тарифе? Кажется, Starter.',
+            'Мы на Business. Пройдёт файл 1200 МиБ?',
             'upload_limits',
-            'Starter - 120 МиБ, Team - 1100 МиБ.',
+            'Starter - 100 МиБ, Team - 1024 МиБ, Business - 10240 МиБ.',
             tool_results=[{'name': 'get_account', 'result': {'plan': 'Team'}}],
         )
-        self.assertIn('1100 МиБ', grounded_answer(data, None))
+        for question, expected in (
+            (data['question'], '1200 МиБ превышает'),
+            ('Мы на Business. Допустим ли файл 1200 МиБ?', '1200 МиБ превышает'),
+            ('Сколько МиБ допускается для файла на нашем текущем тарифе? Кажется, Starter.', '1024 МиБ'),
+        ):
+            with self.subTest(question=question):
+                data['question'] = question
+                answer = grounded_answer(data, None)
+                self.assertIn('на тарифе Team', answer)
+                self.assertIn(expected, answer)
+
+    def test_explicit_hypothetical_plan_can_differ_from_live_plan(self):
+        data = context(
+            'Если мы перейдём на Business, пройдёт файл 1200 МиБ?',
+            'upload_limits',
+            'Team - 1024 МиБ, Business - 10240 МиБ.',
+            tool_results=[{'name': 'get_account', 'result': {'plan': 'Team'}}],
+        )
+        for question in (data['question'], 'Допустим, у нас Business. Пройдёт файл 1200 МиБ?'):
+            with self.subTest(question=question):
+                data['question'] = question
+                answer = grounded_answer(data, None)
+                self.assertIn('на тарифе Business составляет 10240 МиБ', answer)
+                self.assertIn('1200 МиБ укладывается', answer)
 
     def test_sso_uses_current_plan_and_changed_source(self):
         data = context(

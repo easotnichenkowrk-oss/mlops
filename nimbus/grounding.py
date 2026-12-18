@@ -2,6 +2,10 @@ import re
 from decimal import Decimal
 
 PLANS = re.compile(r'\b(?:starter|team|business)\b', re.IGNORECASE)
+HYPOTHETICAL_PLAN = re.compile(
+    rf'\b(?:если бы|предположим[,:]?|допустим[,:]|гипотетически)\s+[^.!?]*{PLANS.pattern}'
+    rf'|\b(?:если\s+(?:мы\s+)?перейд\w*|(?:при|после) перехода)\s+на\s+(?:тариф\s+)?{PLANS.pattern}',
+)
 NUMBER = r'(?:\d{1,3}(?:[ \u00a0\u2009\u202f]\d{3})+|\d+)(?:[,.]\d+)?'
 CAPACITY = r'(?:миб|гиб|мб|гб|mib|gib|mb|gb)'
 SIZE = re.compile(rf'(?<!\w)({NUMBER})\s*({CAPACITY})\b', re.IGNORECASE)
@@ -123,11 +127,9 @@ def policy_answer(context):
     accounts = [event['result'] for event in context['tool_results'] if event['name'] == 'get_account']
     named_plans = {name.casefold(): name.capitalize() for name in PLANS.findall(context['question'])}
     live_plan = accounts[-1].get('plan') if accounts else None
-    if live_plan and re.search(r'текущ|фактич|наш|у нас|в моей', question):
-        plan = live_plan
-    elif len(named_plans) == 1:
+    if len(named_plans) == 1 and (not live_plan or HYPOTHETICAL_PLAN.search(question)):
         plan = next(iter(named_plans.values()))
-    elif not named_plans and live_plan:
+    elif live_plan and (len(named_plans) <= 1 or re.search(r'текущ|фактич|наш|у нас|в моей', question)):
         plan = live_plan
     else:
         return None

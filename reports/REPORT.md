@@ -6,7 +6,7 @@
 
 [Условие задания](../ASSIGNMENT.md) | [Запуск](../README.md) | [Демонстрация](DEMO.md) | [Расширенные проверки](AUDIT.md)
 
-Хеши кода, корпуса, подсказок и конфигурации в этом репозитории совпадают с хешами итоговых прогонов в [JSON для baseline](evidence/hse1/quality-baseline.json) и [JSON для candidate](evidence/hse1/quality-candidate.json).
+Хеши кода, корпуса, подсказок и конфигурации на момент сдачи (`5136bb5`) совпадают с хешами прогонов в [JSON для baseline](evidence/hse1/quality-baseline.json) и [JSON для candidate](evidence/hse1/quality-candidate.json).
 
 ## Что сравнивали
 
