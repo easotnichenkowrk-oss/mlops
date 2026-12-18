@@ -1,0 +1,17 @@
+{
+  "status": {
+    "region": "eu",
+    "status": "outage",
+    "service_id": "upload",
+    "description": "Загрузка файлов недоступна на время проверки.",
+    "incident_id": "INC-HSE1"
+  },
+  "account": {
+    "name": "Aurora",
+    "plan": "Business",
+    "region": "eu",
+    "tenant_id": "aurora",
+    "storage_used_gib": 480,
+    "storage_limit_gib": 500
+  }
+}

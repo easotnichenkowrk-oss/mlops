@@ -1,0 +1,101 @@
+#1 [internal] load local bake definitions
+#1 reading from stdin 1.01kB done
+#1 DONE 0.0s
+
+#2 [internal] load build definition from Dockerfile
+#2 transferring dockerfile: 461B done
+#2 DONE 0.0s
+
+#3 [internal] load metadata for docker.io/library/python:3.12.12-slim-bookworm@sha256:593bd06efe90efa80dc4eee3948be7c0fde4134606dd40d8dd8dbcade98e669c
+#3 DONE 0.1s
+
+#4 [internal] load .dockerignore
+#4 transferring context: 95B done
+#4 DONE 0.0s
+
+#5 [internal] load build context
+#5 transferring context: 40.63kB done
+#5 DONE 0.0s
+
+#6 [1/9] FROM docker.io/library/python:3.12.12-slim-bookworm@sha256:593bd06efe90efa80dc4eee3948be7c0fde4134606dd40d8dd8dbcade98e669c
+#6 resolve docker.io/library/python:3.12.12-slim-bookworm@sha256:593bd06efe90efa80dc4eee3948be7c0fde4134606dd40d8dd8dbcade98e669c done
+#6 DONE 0.0s
+
+#7 [2/9] WORKDIR /app
+#7 CACHED
+
+#8 [3/9] COPY requirements.lock ./
+#8 CACHED
+
+#9 [4/9] RUN pip install --no-cache-dir --no-deps -r requirements.lock
+#9 CACHED
+
+#10 [5/9] COPY nimbus nimbus
+#10 DONE 0.0s
+
+#11 [6/9] COPY config config
+#11 DONE 0.0s
+
+#12 [7/9] COPY prompts prompts
+#12 DONE 0.0s
+
+#13 [8/9] COPY data data
+#13 DONE 0.0s
+
+#14 [9/9] COPY tests tests
+#14 DONE 0.0s
+
+#15 exporting to image
+#15 exporting layers 0.1s done
+#15 exporting manifest sha256:1f2825f2ff52d9d1f1bf7ec095f3effd9ff86fcf0009783bfb6e6c054b359a5b
+#15 exporting manifest sha256:1f2825f2ff52d9d1f1bf7ec095f3effd9ff86fcf0009783bfb6e6c054b359a5b done
+#15 exporting config sha256:c27d4dff50d6a45b69736f046d4bc8d241ea31c52e790fb8f3b0e2684c8267ef done
+#15 exporting attestation manifest sha256:1cf2020f9664dc52a2616b47ddfaa1834793bd1000919855060a504074012f63 done
+#15 exporting manifest list sha256:845e6f6874285ac8909d18d11fd28532532537a84391297bd572e3564e25c6b6 done
+#15 naming to docker.io/library/nimbusdesk-hse1-local:1 done
+#15 unpacking to docker.io/library/nimbusdesk-hse1-local:1 0.0s done
+#15 DONE 0.2s
+
+#16 resolving provenance for metadata file
+#16 DONE 0.0s
+ nimbusdesk-hse1-local:1  Built
+ Network nimbusdesk-hse1-contract_default  Creating
+ Network nimbusdesk-hse1-contract_default  Created
+ Volume nimbusdesk-hse1-contract_database  Creating
+ Volume nimbusdesk-hse1-contract_database  Created
+ Container nimbusdesk-hse1-contract-fake-1  Creating
+ Container nimbusdesk-hse1-contract-postgres-1  Creating
+ Container nimbusdesk-hse1-contract-postgres-1  Created
+ Container nimbusdesk-hse1-contract-domain-1  Creating
+ Container nimbusdesk-hse1-contract-fake-1  Created
+ Container nimbusdesk-hse1-contract-domain-1  Created
+ Container nimbusdesk-hse1-contract-agent-1  Creating
+ Container nimbusdesk-hse1-contract-agent-1  Created
+ Container nimbusdesk-hse1-contract-postgres-1  Starting
+ Container nimbusdesk-hse1-contract-fake-1  Starting
+ Container nimbusdesk-hse1-contract-fake-1  Started
+ Container nimbusdesk-hse1-contract-postgres-1  Started
+ Container nimbusdesk-hse1-contract-postgres-1  Waiting
+ Container nimbusdesk-hse1-contract-postgres-1  Healthy
+ Container nimbusdesk-hse1-contract-domain-1  Starting
+ Container nimbusdesk-hse1-contract-domain-1  Started
+ Container nimbusdesk-hse1-contract-postgres-1  Waiting
+ Container nimbusdesk-hse1-contract-domain-1  Waiting
+ Container nimbusdesk-hse1-contract-fake-1  Waiting
+ Container nimbusdesk-hse1-contract-fake-1  Healthy
+ Container nimbusdesk-hse1-contract-postgres-1  Healthy
+ Container nimbusdesk-hse1-contract-domain-1  Healthy
+ Container nimbusdesk-hse1-contract-agent-1  Starting
+ Container nimbusdesk-hse1-contract-agent-1  Started
+ Container nimbusdesk-hse1-contract-agent-1  Waiting
+ Container nimbusdesk-hse1-contract-fake-1  Waiting
+ Container nimbusdesk-hse1-contract-postgres-1  Waiting
+ Container nimbusdesk-hse1-contract-domain-1  Waiting
+ Container nimbusdesk-hse1-contract-fake-1  Healthy
+ Container nimbusdesk-hse1-contract-domain-1  Healthy
+ Container nimbusdesk-hse1-contract-postgres-1  Healthy
+ Container nimbusdesk-hse1-contract-agent-1  Healthy
+----------------------------------------------------------------------
+Ran 22 tests in 0.775s
+
+OK

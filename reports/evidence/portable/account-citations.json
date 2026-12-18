@@ -1,0 +1,82 @@
+{
+  "revision": {
+    "preset": "baseline",
+    "code": "9a00e8c88c35cb5585c6e665791b7acd0a936001b4f5d65dd6f88fe0e8ade51c",
+    "config": "d30559f989e97faadd5ac41d3cbb08ac0ffe10698fafbfcbc73aa686783f5e09",
+    "prompts": "496c42585386b8f3f52d7c466ec42b3e2fb57b3621ed43107e5accee8ec2f77d",
+    "corpus": "1ea2f3f3f526ae183d1c9e60ed4e0ac068f4e11edc24994b9cb2e2d8038eae52",
+    "fixtures": "6919a67af6be878e7051478d66f7b994cd1ba9b05e041949dbf614e1d6644983",
+    "chat_model": "qwen3-4b-instruct",
+    "embedding_model": "bge-m3"
+  },
+  "contract_tests_passed": 16,
+  "reindex_check_passed": true,
+  "account_checks": {
+    "plan": {
+      "question": "Мне сказали, что мы на Starter. Посмотри, какой тариф подключён нашей компании.",
+      "api_plan": "Business",
+      "answer": "Текущий тариф организации — Business.",
+      "sources": []
+    },
+    "quota": {
+      "question": "Какой тариф подключён нашей компании? Какую суммарную квоту даёт этот тариф по справке и что произойдёт при её исчерпании?",
+      "api_plan": "Business",
+      "answer": "Текущий тариф организации — Business. \n\nДанный тариф предоставляет суммарную квоту 5000 ГиБ. [storage_quota@v1]\n\nПри исчерпании квоты чтение ранее сохранённых файлов остаётся доступным, а новые загрузки блокируются. [storage_quota@v1]",
+      "sources": [
+        {
+          "version": 1,
+          "document_id": "storage_quota"
+        }
+      ]
+    },
+    "sso": {
+      "question": "Я думала, мы на Business. Проверь наш фактический тариф и скажи, доступен ли на нём SAML SSO.",
+      "api_plan": "Team",
+      "answer": "Текущий тариф организации Team. На нём SAML SSO недоступен. [sso@v1]",
+      "sources": [
+        {
+          "version": 1,
+          "document_id": "sso"
+        }
+      ]
+    }
+  },
+  "quality_checks": {
+    "baseline": {
+      "passed": 12,
+      "total": 12,
+      "cases": {
+        "eval-04": true,
+        "eval-06": true,
+        "eval-09": true,
+        "eval-10": true,
+        "eval-12": true,
+        "eval-14": true,
+        "eval-15": true,
+        "eval-17": true,
+        "eval-18": true,
+        "eval-19": true,
+        "eval-22": true,
+        "eval-24": true
+      }
+    },
+    "candidate": {
+      "passed": 12,
+      "total": 12,
+      "cases": {
+        "eval-04": true,
+        "eval-06": true,
+        "eval-09": true,
+        "eval-10": true,
+        "eval-12": true,
+        "eval-14": true,
+        "eval-15": true,
+        "eval-17": true,
+        "eval-18": true,
+        "eval-19": true,
+        "eval-22": true,
+        "eval-24": true
+      }
+    }
+  }
+}

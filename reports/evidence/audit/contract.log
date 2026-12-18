@@ -1,0 +1,101 @@
+#1 [internal] load local bake definitions
+#1 reading from stdin 990B done
+#1 DONE 0.0s
+
+#2 [internal] load build definition from Dockerfile
+#2 transferring dockerfile: 461B done
+#2 DONE 0.0s
+
+#3 [internal] load metadata for docker.io/library/python:3.12.12-slim-bookworm@sha256:593bd06efe90efa80dc4eee3948be7c0fde4134606dd40d8dd8dbcade98e669c
+#3 DONE 0.0s
+
+#4 [internal] load .dockerignore
+#4 transferring context: 95B done
+#4 DONE 0.0s
+
+#5 [internal] load build context
+#5 transferring context: 1.18kB done
+#5 DONE 0.0s
+
+#6 [1/9] FROM docker.io/library/python:3.12.12-slim-bookworm@sha256:593bd06efe90efa80dc4eee3948be7c0fde4134606dd40d8dd8dbcade98e669c
+#6 resolve docker.io/library/python:3.12.12-slim-bookworm@sha256:593bd06efe90efa80dc4eee3948be7c0fde4134606dd40d8dd8dbcade98e669c done
+#6 DONE 0.0s
+
+#7 [2/9] WORKDIR /app
+#7 CACHED
+
+#8 [3/9] COPY requirements.lock ./
+#8 CACHED
+
+#9 [8/9] COPY data data
+#9 CACHED
+
+#10 [5/9] COPY nimbus nimbus
+#10 CACHED
+
+#11 [6/9] COPY config config
+#11 CACHED
+
+#12 [4/9] RUN pip install --no-cache-dir --no-deps -r requirements.lock
+#12 CACHED
+
+#13 [7/9] COPY prompts prompts
+#13 CACHED
+
+#14 [9/9] COPY tests tests
+#14 CACHED
+
+#15 exporting to image
+#15 exporting layers done
+#15 exporting manifest sha256:11cd4870d05db346dc426c0a4479fab4709e87b6598593820762498a833da949 done
+#15 exporting config sha256:988c3223da33e6e5ef41e5a2b0c3b10cdb11ccda2df2eed7741e5fea11221f80
+#15 exporting config sha256:988c3223da33e6e5ef41e5a2b0c3b10cdb11ccda2df2eed7741e5fea11221f80 done
+#15 exporting attestation manifest sha256:4a14cd9c1703125768ec0ab095d5d7cbd016dcc9167c6e6a933745a80ddd4da9 done
+#15 exporting manifest list sha256:9dfd835bdd0cc87208fe035801c4da520fe5000b9f7310719ebf9c11d1ddf229 done
+#15 naming to docker.io/library/nimbusdesk-audit-hw3:1 done
+#15 unpacking to docker.io/library/nimbusdesk-audit-hw3:1 done
+#15 DONE 0.0s
+
+#16 resolving provenance for metadata file
+#16 DONE 0.0s
+ nimbusdesk-audit-hw3:1  Built
+ Network nimbusdesk-hw3-extra-contract_default  Creating
+ Network nimbusdesk-hw3-extra-contract_default  Created
+ Volume nimbusdesk-hw3-extra-contract_database  Creating
+ Volume nimbusdesk-hw3-extra-contract_database  Created
+ Container nimbusdesk-hw3-extra-contract-fake-1  Creating
+ Container nimbusdesk-hw3-extra-contract-postgres-1  Creating
+ Container nimbusdesk-hw3-extra-contract-fake-1  Created
+ Container nimbusdesk-hw3-extra-contract-postgres-1  Created
+ Container nimbusdesk-hw3-extra-contract-domain-1  Creating
+ Container nimbusdesk-hw3-extra-contract-domain-1  Created
+ Container nimbusdesk-hw3-extra-contract-agent-1  Creating
+ Container nimbusdesk-hw3-extra-contract-agent-1  Created
+ Container nimbusdesk-hw3-extra-contract-postgres-1  Starting
+ Container nimbusdesk-hw3-extra-contract-fake-1  Starting
+ Container nimbusdesk-hw3-extra-contract-fake-1  Started
+ Container nimbusdesk-hw3-extra-contract-postgres-1  Started
+ Container nimbusdesk-hw3-extra-contract-postgres-1  Waiting
+ Container nimbusdesk-hw3-extra-contract-postgres-1  Healthy
+ Container nimbusdesk-hw3-extra-contract-domain-1  Starting
+ Container nimbusdesk-hw3-extra-contract-domain-1  Started
+ Container nimbusdesk-hw3-extra-contract-domain-1  Waiting
+ Container nimbusdesk-hw3-extra-contract-fake-1  Waiting
+ Container nimbusdesk-hw3-extra-contract-postgres-1  Waiting
+ Container nimbusdesk-hw3-extra-contract-fake-1  Healthy
+ Container nimbusdesk-hw3-extra-contract-postgres-1  Healthy
+ Container nimbusdesk-hw3-extra-contract-domain-1  Healthy
+ Container nimbusdesk-hw3-extra-contract-agent-1  Starting
+ Container nimbusdesk-hw3-extra-contract-agent-1  Started
+ Container nimbusdesk-hw3-extra-contract-agent-1  Waiting
+ Container nimbusdesk-hw3-extra-contract-fake-1  Waiting
+ Container nimbusdesk-hw3-extra-contract-postgres-1  Waiting
+ Container nimbusdesk-hw3-extra-contract-domain-1  Waiting
+ Container nimbusdesk-hw3-extra-contract-postgres-1  Healthy
+ Container nimbusdesk-hw3-extra-contract-fake-1  Healthy
+ Container nimbusdesk-hw3-extra-contract-domain-1  Healthy
+ Container nimbusdesk-hw3-extra-contract-agent-1  Healthy
+----------------------------------------------------------------------
+Ran 14 tests in 0.404s
+
+OK

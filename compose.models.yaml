@@ -1,0 +1,25 @@
+x-model: &model
+  image: ghcr.io/ggml-org/llama.cpp@sha256:b5197d09c3a2c93bd2b8348b4e9c1080975213ed101f3af1b96276f27ab9a30b
+  volumes:
+    - ./.models:/models:ro
+  healthcheck:
+    test: ['CMD', 'curl', '--fail', '--silent', 'http://127.0.0.1:8080/health']
+    interval: 3s
+    timeout: 5s
+    retries: 30
+services:
+  qwen:
+    <<: *model
+    command: ['--host', '0.0.0.0', '--port', '8080', '-m', '/models/qwen.gguf', '--alias', 'qwen3-4b-instruct', '-ngl', '0', '-c', '16384', '-np', '2', '-t', '4', '-b', '1024', '-ub', '256', '--jinja']
+  bge:
+    <<: *model
+    command: ['--host', '0.0.0.0', '--port', '8080', '-m', '/models/bge.gguf', '--alias', 'bge-m3', '-ngl', '0', '-c', '8192', '-np', '1', '-t', '4', '-b', '2048', '-ub', '2048', '--embeddings', '--pooling', 'cls']
+  agent:
+    environment:
+      MODEL_URL: http://qwen:8080/v1
+      EMBED_URL: http://bge:8080/v1
+    depends_on:
+      qwen:
+        condition: service_healthy
+      bge:
+        condition: service_healthy

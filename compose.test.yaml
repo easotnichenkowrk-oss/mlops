@@ -1,0 +1,22 @@
+services:
+  domain:
+    environment:
+      TEST_MODE: '1'
+  agent:
+    ports: !override
+      - '127.0.0.1:${CONTRACT_API_PORT:-18005}:8000'
+    environment:
+      MODEL_URL: http://fake:8002/v1
+      EMBED_URL: http://fake:8002/v1
+      TEST_MODE: '1'
+    depends_on:
+      fake:
+        condition: service_healthy
+  fake:
+    image: ${NIMBUS_IMAGE:-nimbusdesk-local-hw3:1}
+    command: ['uvicorn', 'tests.fake_models:app', '--host', '0.0.0.0', '--port', '8002']
+    healthcheck:
+      test: ['CMD', 'python', '-c', 'import urllib.request; urllib.request.urlopen(''http://127.0.0.1:8002/v1/models'',timeout=3)']
+      interval: 2s
+      timeout: 4s
+      retries: 15

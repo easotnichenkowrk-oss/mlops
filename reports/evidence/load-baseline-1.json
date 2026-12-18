@@ -1,0 +1,2092 @@
+{
+  "finished_utc": "2026-12-17T21:08:25.601848+00:00",
+  "revision": {
+    "preset": "baseline",
+    "code": "d96a2358c5c89291407ffcbf266e316d1afd77c95376cd796458b174d1e088dd",
+    "config": "ee12d46534043ef6c53bd5175570602981857117f813218d4026a60e2b83ec1e",
+    "prompts": "ebfcc84159509719b699c3e401d0a3f79f84c500e50c9b438addb25adbb93f36",
+    "corpus": "1ea2f3f3f526ae183d1c9e60ed4e0ac068f4e11edc24994b9cb2e2d8038eae52",
+    "fixtures": "6919a67af6be878e7051478d66f7b994cd1ba9b05e041949dbf614e1d6644983",
+    "chat_model": "qwen3-4b-instruct",
+    "embedding_model": "bge-m3"
+  },
+  "index": {
+    "source_hash": "1ea2f3f3f526ae183d1c9e60ed4e0ac068f4e11edc24994b9cb2e2d8038eae52",
+    "embedding_model": "bge-m3"
+  },
+  "concurrency": 1,
+  "world": "eval-load-5e665fb2881a4dc4",
+  "warmup": [
+    {
+      "index": "warm-0",
+      "user": "alice",
+      "message": "Какой срок хранения удалённых файлов на Team?",
+      "http_status": 200,
+      "text": "Срок хранения удалённых файлов на тарифе Team — 30 дней [deleted_retention@v2]. После истечения этого срока восстановление файлов средствами NimbusDesk становится недоступным.",
+      "events": [
+        {
+          "event": "start",
+          "request_id": "5cfbaa75-9cf6-445c-9378-4d4d8484732b"
+        },
+        {
+          "event": "text",
+          "text": "С"
+        },
+        {
+          "event": "text",
+          "text": "рок"
+        },
+        {
+          "event": "text",
+          "text": " х"
+        },
+        {
+          "event": "text",
+          "text": "ран"
+        },
+        {
+          "event": "text",
+          "text": "ения"
+        },
+        {
+          "event": "text",
+          "text": " удал"
+        },
+        {
+          "event": "text",
+          "text": "ён"
+        },
+        {
+          "event": "text",
+          "text": "ных"
+        },
+        {
+          "event": "text",
+          "text": " файл"
+        },
+        {
+          "event": "text",
+          "text": "ов"
+        },
+        {
+          "event": "text",
+          "text": " на"
+        },
+        {
+          "event": "text",
+          "text": " т"
+        },
+        {
+          "event": "text",
+          "text": "ар"
+        },
+        {
+          "event": "text",
+          "text": "иф"
+        },
+        {
+          "event": "text",
+          "text": "е"
+        },
+        {
+          "event": "text",
+          "text": " Team"
+        },
+        {
+          "event": "text",
+          "text": " —"
+        },
+        {
+          "event": "text",
+          "text": " "
+        },
+        {
+          "event": "text",
+          "text": "3"
+        },
+        {
+          "event": "text",
+          "text": "0"
+        },
+        {
+          "event": "text",
+          "text": " дней"
+        },
+        {
+          "event": "text",
+          "text": " "
+        },
+        {
+          "event": "text",
+          "text": "[deleted_retention@v2]."
+        },
+        {
+          "event": "text",
+          "text": " После"
+        },
+        {
+          "event": "text",
+          "text": " ист"
+        },
+        {
+          "event": "text",
+          "text": "еч"
+        },
+        {
+          "event": "text",
+          "text": "ения"
+        },
+        {
+          "event": "text",
+          "text": " этого"
+        },
+        {
+          "event": "text",
+          "text": " с"
+        },
+        {
+          "event": "text",
+          "text": "р"
+        },
+        {
+          "event": "text",
+          "text": "ока"
+        },
+        {
+          "event": "text",
+          "text": " вос"
+        },
+        {
+          "event": "text",
+          "text": "станов"
+        },
+        {
+          "event": "text",
+          "text": "ление"
+        },
+        {
+          "event": "text",
+          "text": " файл"
+        },
+        {
+          "event": "text",
+          "text": "ов"
+        },
+        {
+          "event": "text",
+          "text": " средств"
+        },
+        {
+          "event": "text",
+          "text": "ами"
+        },
+        {
+          "event": "text",
+          "text": " Nimbus"
+        },
+        {
+          "event": "text",
+          "text": "Desk"
+        },
+        {
+          "event": "text",
+          "text": " становится"
+        },
+        {
+          "event": "text",
+          "text": " нед"
+        },
+        {
+          "event": "text",
+          "text": "ост"
+        },
+        {
+          "event": "text",
+          "text": "уп"
+        },
+        {
+          "event": "text",
+          "text": "ным"
+        },
+        {
+          "event": "text",
+          "text": "."
+        },
+        {
+          "event": "finish",
+          "request_id": "5cfbaa75-9cf6-445c-9378-4d4d8484732b",
+          "state": "completed",
+          "error": null,
+          "sources": [
+            {
+              "document_id": "deleted_retention",
+              "version": 2
+            }
+          ],
+          "first_text_ms": 4290.77,
+          "duration_ms": 5990.174
+        }
+      ],
+      "finish": {
+        "event": "finish",
+        "request_id": "5cfbaa75-9cf6-445c-9378-4d4d8484732b",
+        "state": "completed",
+        "error": null,
+        "sources": [
+          {
+            "document_id": "deleted_retention",
+            "version": 2
+          }
+        ],
+        "first_text_ms": 4290.77,
+        "duration_ms": 5990.174
+      },
+      "first_text_ms": 4293.747,
+      "duration_ms": 5995.162,
+      "ok": true
+    },
+    {
+      "index": "warm-1",
+      "user": "alice",
+      "message": "Какого размера файл можно загрузить на Starter?",
+      "http_status": 200,
+      "text": "",
+      "events": [
+        {
+          "event": "start",
+          "request_id": "37497f0d-3de0-489a-8fb2-b2c18e82b33a"
+        },
+        {
+          "event": "finish",
+          "request_id": "37497f0d-3de0-489a-8fb2-b2c18e82b33a",
+          "state": "error",
+          "error": "invalid_tool_arguments",
+          "sources": [],
+          "first_text_ms": null,
+          "duration_ms": 3053.521
+        }
+      ],
+      "finish": {
+        "event": "finish",
+        "request_id": "37497f0d-3de0-489a-8fb2-b2c18e82b33a",
+        "state": "error",
+        "error": "invalid_tool_arguments",
+        "sources": [],
+        "first_text_ms": null,
+        "duration_ms": 3053.521
+      },
+      "first_text_ms": null,
+      "duration_ms": 3060.505,
+      "ok": false
+    },
+    {
+      "index": "warm-2",
+      "user": "boris",
+      "message": "Какой у нас сейчас тариф? Проверь, пожалуйста.",
+      "http_status": 200,
+      "text": "Текущий тариф — Business [plan_changes@v1].",
+      "events": [
+        {
+          "event": "start",
+          "request_id": "24431baa-d354-4daf-b014-9fbc0f1d11b2"
+        },
+        {
+          "event": "text",
+          "text": "Т"
+        },
+        {
+          "event": "text",
+          "text": "ек"
+        },
+        {
+          "event": "text",
+          "text": "ущ"
+        },
+        {
+          "event": "text",
+          "text": "ий"
+        },
+        {
+          "event": "text",
+          "text": " т"
+        },
+        {
+          "event": "text",
+          "text": "ар"
+        },
+        {
+          "event": "text",
+          "text": "иф"
+        },
+        {
+          "event": "text",
+          "text": " —"
+        },
+        {
+          "event": "text",
+          "text": " Business"
+        },
+        {
+          "event": "text",
+          "text": " "
+        },
+        {
+          "event": "text",
+          "text": "[plan_changes@v1]."
+        },
+        {
+          "event": "finish",
+          "request_id": "24431baa-d354-4daf-b014-9fbc0f1d11b2",
+          "state": "completed",
+          "error": null,
+          "sources": [
+            {
+              "document_id": "plan_changes",
+              "version": 1
+            }
+          ],
+          "first_text_ms": 5997.225,
+          "duration_ms": 6553.052
+        }
+      ],
+      "finish": {
+        "event": "finish",
+        "request_id": "24431baa-d354-4daf-b014-9fbc0f1d11b2",
+        "state": "completed",
+        "error": null,
+        "sources": [
+          {
+            "document_id": "plan_changes",
+            "version": 1
+          }
+        ],
+        "first_text_ms": 5997.225,
+        "duration_ms": 6553.052
+      },
+      "first_text_ms": 5999.626,
+      "duration_ms": 6557.19,
+      "ok": true
+    },
+    {
+      "index": "warm-3",
+      "user": "alice",
+      "message": "Проверь, есть ли сейчас сбой у поиска.",
+      "http_status": 200,
+      "text": "У поиска сейчас нет сбоя: сервис работает в штатном режиме (status: operational). [service_incidents@v1]",
+      "events": [
+        {
+          "event": "start",
+          "request_id": "204abf1f-800b-4d27-a46e-038d0d1ccf93"
+        },
+        {
+          "event": "text",
+          "text": "У"
+        },
+        {
+          "event": "text",
+          "text": " по"
+        },
+        {
+          "event": "text",
+          "text": "ис"
+        },
+        {
+          "event": "text",
+          "text": "ка"
+        },
+        {
+          "event": "text",
+          "text": " сейчас"
+        },
+        {
+          "event": "text",
+          "text": " нет"
+        },
+        {
+          "event": "text",
+          "text": " с"
+        },
+        {
+          "event": "text",
+          "text": "б"
+        },
+        {
+          "event": "text",
+          "text": "оя"
+        },
+        {
+          "event": "text",
+          "text": ":"
+        },
+        {
+          "event": "text",
+          "text": " сервис"
+        },
+        {
+          "event": "text",
+          "text": " работает"
+        },
+        {
+          "event": "text",
+          "text": " в"
+        },
+        {
+          "event": "text",
+          "text": " ш"
+        },
+        {
+          "event": "text",
+          "text": "т"
+        },
+        {
+          "event": "text",
+          "text": "ат"
+        },
+        {
+          "event": "text",
+          "text": "ном"
+        },
+        {
+          "event": "text",
+          "text": " режим"
+        },
+        {
+          "event": "text",
+          "text": "е"
+        },
+        {
+          "event": "text",
+          "text": " ("
+        },
+        {
+          "event": "text",
+          "text": "status"
+        },
+        {
+          "event": "text",
+          "text": ":"
+        },
+        {
+          "event": "text",
+          "text": " operational"
+        },
+        {
+          "event": "text",
+          "text": ")."
+        },
+        {
+          "event": "text",
+          "text": " "
+        },
+        {
+          "event": "text",
+          "text": "[service_incidents@v1]"
+        },
+        {
+          "event": "finish",
+          "request_id": "204abf1f-800b-4d27-a46e-038d0d1ccf93",
+          "state": "completed",
+          "error": null,
+          "sources": [
+            {
+              "document_id": "service_incidents",
+              "version": 1
+            }
+          ],
+          "first_text_ms": 6895.396,
+          "duration_ms": 7973.65
+        }
+      ],
+      "finish": {
+        "event": "finish",
+        "request_id": "204abf1f-800b-4d27-a46e-038d0d1ccf93",
+        "state": "completed",
+        "error": null,
+        "sources": [
+          {
+            "document_id": "service_incidents",
+            "version": 1
+          }
+        ],
+        "first_text_ms": 6895.396,
+        "duration_ms": 7973.65
+      },
+      "first_text_ms": 6898.057,
+      "duration_ms": 7984.1,
+      "ok": true
+    }
+  ],
+  "requests": [
+    {
+      "index": 0,
+      "user": "alice",
+      "message": "Какой срок хранения удалённых файлов на Team?",
+      "http_status": 200,
+      "text": "Срок хранения удалённых файлов на тарифе Team — 30 дней [deleted_retention@v2]. После истечения этого срока восстановление файлов средствами NimbusDesk становится недоступным.",
+      "events": [
+        {
+          "event": "start",
+          "request_id": "38261094-016e-4cbd-8425-517d3b3fa539"
+        },
+        {
+          "event": "text",
+          "text": "С"
+        },
+        {
+          "event": "text",
+          "text": "рок"
+        },
+        {
+          "event": "text",
+          "text": " х"
+        },
+        {
+          "event": "text",
+          "text": "ран"
+        },
+        {
+          "event": "text",
+          "text": "ения"
+        },
+        {
+          "event": "text",
+          "text": " удал"
+        },
+        {
+          "event": "text",
+          "text": "ён"
+        },
+        {
+          "event": "text",
+          "text": "ных"
+        },
+        {
+          "event": "text",
+          "text": " файл"
+        },
+        {
+          "event": "text",
+          "text": "ов"
+        },
+        {
+          "event": "text",
+          "text": " на"
+        },
+        {
+          "event": "text",
+          "text": " т"
+        },
+        {
+          "event": "text",
+          "text": "ар"
+        },
+        {
+          "event": "text",
+          "text": "иф"
+        },
+        {
+          "event": "text",
+          "text": "е"
+        },
+        {
+          "event": "text",
+          "text": " Team"
+        },
+        {
+          "event": "text",
+          "text": " —"
+        },
+        {
+          "event": "text",
+          "text": " "
+        },
+        {
+          "event": "text",
+          "text": "3"
+        },
+        {
+          "event": "text",
+          "text": "0"
+        },
+        {
+          "event": "text",
+          "text": " дней"
+        },
+        {
+          "event": "text",
+          "text": " "
+        },
+        {
+          "event": "text",
+          "text": "[deleted_retention@v2]."
+        },
+        {
+          "event": "text",
+          "text": " После"
+        },
+        {
+          "event": "text",
+          "text": " ист"
+        },
+        {
+          "event": "text",
+          "text": "еч"
+        },
+        {
+          "event": "text",
+          "text": "ения"
+        },
+        {
+          "event": "text",
+          "text": " этого"
+        },
+        {
+          "event": "text",
+          "text": " с"
+        },
+        {
+          "event": "text",
+          "text": "р"
+        },
+        {
+          "event": "text",
+          "text": "ока"
+        },
+        {
+          "event": "text",
+          "text": " вос"
+        },
+        {
+          "event": "text",
+          "text": "станов"
+        },
+        {
+          "event": "text",
+          "text": "ление"
+        },
+        {
+          "event": "text",
+          "text": " файл"
+        },
+        {
+          "event": "text",
+          "text": "ов"
+        },
+        {
+          "event": "text",
+          "text": " средств"
+        },
+        {
+          "event": "text",
+          "text": "ами"
+        },
+        {
+          "event": "text",
+          "text": " Nimbus"
+        },
+        {
+          "event": "text",
+          "text": "Desk"
+        },
+        {
+          "event": "text",
+          "text": " становится"
+        },
+        {
+          "event": "text",
+          "text": " нед"
+        },
+        {
+          "event": "text",
+          "text": "ост"
+        },
+        {
+          "event": "text",
+          "text": "уп"
+        },
+        {
+          "event": "text",
+          "text": "ным"
+        },
+        {
+          "event": "text",
+          "text": "."
+        },
+        {
+          "event": "finish",
+          "request_id": "38261094-016e-4cbd-8425-517d3b3fa539",
+          "state": "completed",
+          "error": null,
+          "sources": [
+            {
+              "document_id": "deleted_retention",
+              "version": 2
+            }
+          ],
+          "first_text_ms": 2457.691,
+          "duration_ms": 4183.503
+        }
+      ],
+      "finish": {
+        "event": "finish",
+        "request_id": "38261094-016e-4cbd-8425-517d3b3fa539",
+        "state": "completed",
+        "error": null,
+        "sources": [
+          {
+            "document_id": "deleted_retention",
+            "version": 2
+          }
+        ],
+        "first_text_ms": 2457.691,
+        "duration_ms": 4183.503
+      },
+      "first_text_ms": 2461.794,
+      "duration_ms": 4191.586,
+      "ok": true
+    },
+    {
+      "index": 1,
+      "user": "alice",
+      "message": "Какого размера файл можно загрузить на Starter?",
+      "http_status": 200,
+      "text": "",
+      "events": [
+        {
+          "event": "start",
+          "request_id": "cd1554a3-ccc2-4eb4-a144-4975fffb1a33"
+        },
+        {
+          "event": "finish",
+          "request_id": "cd1554a3-ccc2-4eb4-a144-4975fffb1a33",
+          "state": "error",
+          "error": "invalid_tool_arguments",
+          "sources": [],
+          "first_text_ms": null,
+          "duration_ms": 772.624
+        }
+      ],
+      "finish": {
+        "event": "finish",
+        "request_id": "cd1554a3-ccc2-4eb4-a144-4975fffb1a33",
+        "state": "error",
+        "error": "invalid_tool_arguments",
+        "sources": [],
+        "first_text_ms": null,
+        "duration_ms": 772.624
+      },
+      "first_text_ms": null,
+      "duration_ms": 777.516,
+      "ok": false
+    },
+    {
+      "index": 2,
+      "user": "boris",
+      "message": "Какой у нас сейчас тариф? Проверь, пожалуйста.",
+      "http_status": 200,
+      "text": "Текущий тариф — Business [plan_changes@v1].",
+      "events": [
+        {
+          "event": "start",
+          "request_id": "b1ef3ee0-82c2-4983-98e6-df3ed2665ebc"
+        },
+        {
+          "event": "text",
+          "text": "Т"
+        },
+        {
+          "event": "text",
+          "text": "ек"
+        },
+        {
+          "event": "text",
+          "text": "ущ"
+        },
+        {
+          "event": "text",
+          "text": "ий"
+        },
+        {
+          "event": "text",
+          "text": " т"
+        },
+        {
+          "event": "text",
+          "text": "ар"
+        },
+        {
+          "event": "text",
+          "text": "иф"
+        },
+        {
+          "event": "text",
+          "text": " —"
+        },
+        {
+          "event": "text",
+          "text": " Business"
+        },
+        {
+          "event": "text",
+          "text": " "
+        },
+        {
+          "event": "text",
+          "text": "[plan_changes@v1]."
+        },
+        {
+          "event": "finish",
+          "request_id": "b1ef3ee0-82c2-4983-98e6-df3ed2665ebc",
+          "state": "completed",
+          "error": null,
+          "sources": [
+            {
+              "document_id": "plan_changes",
+              "version": 1
+            }
+          ],
+          "first_text_ms": 1568.796,
+          "duration_ms": 2116.903
+        }
+      ],
+      "finish": {
+        "event": "finish",
+        "request_id": "b1ef3ee0-82c2-4983-98e6-df3ed2665ebc",
+        "state": "completed",
+        "error": null,
+        "sources": [
+          {
+            "document_id": "plan_changes",
+            "version": 1
+          }
+        ],
+        "first_text_ms": 1568.796,
+        "duration_ms": 2116.903
+      },
+      "first_text_ms": 1570.851,
+      "duration_ms": 2122.556,
+      "ok": true
+    },
+    {
+      "index": 3,
+      "user": "alice",
+      "message": "Проверь, есть ли сейчас сбой у поиска.",
+      "http_status": 200,
+      "text": "У поиска сейчас нет сбоя: сервис работает в штатном режиме (status: operational). [service_incidents@v1]",
+      "events": [
+        {
+          "event": "start",
+          "request_id": "47ac6b7e-ab72-4513-8676-f58403057814"
+        },
+        {
+          "event": "text",
+          "text": "У"
+        },
+        {
+          "event": "text",
+          "text": " по"
+        },
+        {
+          "event": "text",
+          "text": "ис"
+        },
+        {
+          "event": "text",
+          "text": "ка"
+        },
+        {
+          "event": "text",
+          "text": " сейчас"
+        },
+        {
+          "event": "text",
+          "text": " нет"
+        },
+        {
+          "event": "text",
+          "text": " с"
+        },
+        {
+          "event": "text",
+          "text": "б"
+        },
+        {
+          "event": "text",
+          "text": "оя"
+        },
+        {
+          "event": "text",
+          "text": ":"
+        },
+        {
+          "event": "text",
+          "text": " сервис"
+        },
+        {
+          "event": "text",
+          "text": " работает"
+        },
+        {
+          "event": "text",
+          "text": " в"
+        },
+        {
+          "event": "text",
+          "text": " ш"
+        },
+        {
+          "event": "text",
+          "text": "т"
+        },
+        {
+          "event": "text",
+          "text": "ат"
+        },
+        {
+          "event": "text",
+          "text": "ном"
+        },
+        {
+          "event": "text",
+          "text": " режим"
+        },
+        {
+          "event": "text",
+          "text": "е"
+        },
+        {
+          "event": "text",
+          "text": " ("
+        },
+        {
+          "event": "text",
+          "text": "status"
+        },
+        {
+          "event": "text",
+          "text": ":"
+        },
+        {
+          "event": "text",
+          "text": " operational"
+        },
+        {
+          "event": "text",
+          "text": ")."
+        },
+        {
+          "event": "text",
+          "text": " "
+        },
+        {
+          "event": "text",
+          "text": "[service_incidents@v1]"
+        },
+        {
+          "event": "finish",
+          "request_id": "47ac6b7e-ab72-4513-8676-f58403057814",
+          "state": "completed",
+          "error": null,
+          "sources": [
+            {
+              "document_id": "service_incidents",
+              "version": 1
+            }
+          ],
+          "first_text_ms": 2089.769,
+          "duration_ms": 3241.221
+        }
+      ],
+      "finish": {
+        "event": "finish",
+        "request_id": "47ac6b7e-ab72-4513-8676-f58403057814",
+        "state": "completed",
+        "error": null,
+        "sources": [
+          {
+            "document_id": "service_incidents",
+            "version": 1
+          }
+        ],
+        "first_text_ms": 2089.769,
+        "duration_ms": 3241.221
+      },
+      "first_text_ms": 2093.643,
+      "duration_ms": 3261.572,
+      "ok": true
+    },
+    {
+      "index": 4,
+      "user": "alice",
+      "message": "Как сохраняется история версий на Business?",
+      "http_status": 200,
+      "text": "История версий на тарифе Business сохраняется для 100 последних версий одного файла. Просмотр версий доступен читателю, а восстановление — редактору или администратору. [version_history@v1]",
+      "events": [
+        {
+          "event": "start",
+          "request_id": "5f491273-0653-4b9e-ba55-a3e52b333f3a"
+        },
+        {
+          "event": "text",
+          "text": "И"
+        },
+        {
+          "event": "text",
+          "text": "ст"
+        },
+        {
+          "event": "text",
+          "text": "ор"
+        },
+        {
+          "event": "text",
+          "text": "ия"
+        },
+        {
+          "event": "text",
+          "text": " вер"
+        },
+        {
+          "event": "text",
+          "text": "с"
+        },
+        {
+          "event": "text",
+          "text": "ий"
+        },
+        {
+          "event": "text",
+          "text": " на"
+        },
+        {
+          "event": "text",
+          "text": " т"
+        },
+        {
+          "event": "text",
+          "text": "ар"
+        },
+        {
+          "event": "text",
+          "text": "иф"
+        },
+        {
+          "event": "text",
+          "text": "е"
+        },
+        {
+          "event": "text",
+          "text": " Business"
+        },
+        {
+          "event": "text",
+          "text": " сохран"
+        },
+        {
+          "event": "text",
+          "text": "я"
+        },
+        {
+          "event": "text",
+          "text": "ется"
+        },
+        {
+          "event": "text",
+          "text": " для"
+        },
+        {
+          "event": "text",
+          "text": " "
+        },
+        {
+          "event": "text",
+          "text": "1"
+        },
+        {
+          "event": "text",
+          "text": "0"
+        },
+        {
+          "event": "text",
+          "text": "0"
+        },
+        {
+          "event": "text",
+          "text": " послед"
+        },
+        {
+          "event": "text",
+          "text": "них"
+        },
+        {
+          "event": "text",
+          "text": " вер"
+        },
+        {
+          "event": "text",
+          "text": "с"
+        },
+        {
+          "event": "text",
+          "text": "ий"
+        },
+        {
+          "event": "text",
+          "text": " одного"
+        },
+        {
+          "event": "text",
+          "text": " файла"
+        },
+        {
+          "event": "text",
+          "text": "."
+        },
+        {
+          "event": "text",
+          "text": " П"
+        },
+        {
+          "event": "text",
+          "text": "рос"
+        },
+        {
+          "event": "text",
+          "text": "мотр"
+        },
+        {
+          "event": "text",
+          "text": " вер"
+        },
+        {
+          "event": "text",
+          "text": "с"
+        },
+        {
+          "event": "text",
+          "text": "ий"
+        },
+        {
+          "event": "text",
+          "text": " доступ"
+        },
+        {
+          "event": "text",
+          "text": "ен"
+        },
+        {
+          "event": "text",
+          "text": " ч"
+        },
+        {
+          "event": "text",
+          "text": "ит"
+        },
+        {
+          "event": "text",
+          "text": "ат"
+        },
+        {
+          "event": "text",
+          "text": "ел"
+        },
+        {
+          "event": "text",
+          "text": "ю"
+        },
+        {
+          "event": "text",
+          "text": ","
+        },
+        {
+          "event": "text",
+          "text": " а"
+        },
+        {
+          "event": "text",
+          "text": " вос"
+        },
+        {
+          "event": "text",
+          "text": "станов"
+        },
+        {
+          "event": "text",
+          "text": "ление"
+        },
+        {
+          "event": "text",
+          "text": " —"
+        },
+        {
+          "event": "text",
+          "text": " р"
+        },
+        {
+          "event": "text",
+          "text": "едак"
+        },
+        {
+          "event": "text",
+          "text": "тор"
+        },
+        {
+          "event": "text",
+          "text": "у"
+        },
+        {
+          "event": "text",
+          "text": " или"
+        },
+        {
+          "event": "text",
+          "text": " ад"
+        },
+        {
+          "event": "text",
+          "text": "министр"
+        },
+        {
+          "event": "text",
+          "text": "атор"
+        },
+        {
+          "event": "text",
+          "text": "у"
+        },
+        {
+          "event": "text",
+          "text": "."
+        },
+        {
+          "event": "text",
+          "text": " "
+        },
+        {
+          "event": "text",
+          "text": "[version_history@v1]"
+        },
+        {
+          "event": "finish",
+          "request_id": "5f491273-0653-4b9e-ba55-a3e52b333f3a",
+          "state": "completed",
+          "error": null,
+          "sources": [
+            {
+              "document_id": "version_history",
+              "version": 1
+            }
+          ],
+          "first_text_ms": 4868.524,
+          "duration_ms": 6994.283
+        }
+      ],
+      "finish": {
+        "event": "finish",
+        "request_id": "5f491273-0653-4b9e-ba55-a3e52b333f3a",
+        "state": "completed",
+        "error": null,
+        "sources": [
+          {
+            "document_id": "version_history",
+            "version": 1
+          }
+        ],
+        "first_text_ms": 4868.524,
+        "duration_ms": 6994.283
+      },
+      "first_text_ms": 4871.609,
+      "duration_ms": 6999.731,
+      "ok": true
+    },
+    {
+      "index": 5,
+      "user": "alice",
+      "message": "Какой срок хранения удалённых файлов на Team?",
+      "http_status": 200,
+      "text": "Срок хранения удалённых файлов на тарифе Team — 30 дней [deleted_retention@v2]. После истечения этого срока восстановление файлов средствами NimbusDesk становится недоступным.",
+      "events": [
+        {
+          "event": "start",
+          "request_id": "d9271a57-14b8-4848-a10e-025bf20d48c6"
+        },
+        {
+          "event": "text",
+          "text": "С"
+        },
+        {
+          "event": "text",
+          "text": "рок"
+        },
+        {
+          "event": "text",
+          "text": " х"
+        },
+        {
+          "event": "text",
+          "text": "ран"
+        },
+        {
+          "event": "text",
+          "text": "ения"
+        },
+        {
+          "event": "text",
+          "text": " удал"
+        },
+        {
+          "event": "text",
+          "text": "ён"
+        },
+        {
+          "event": "text",
+          "text": "ных"
+        },
+        {
+          "event": "text",
+          "text": " файл"
+        },
+        {
+          "event": "text",
+          "text": "ов"
+        },
+        {
+          "event": "text",
+          "text": " на"
+        },
+        {
+          "event": "text",
+          "text": " т"
+        },
+        {
+          "event": "text",
+          "text": "ар"
+        },
+        {
+          "event": "text",
+          "text": "иф"
+        },
+        {
+          "event": "text",
+          "text": "е"
+        },
+        {
+          "event": "text",
+          "text": " Team"
+        },
+        {
+          "event": "text",
+          "text": " —"
+        },
+        {
+          "event": "text",
+          "text": " "
+        },
+        {
+          "event": "text",
+          "text": "3"
+        },
+        {
+          "event": "text",
+          "text": "0"
+        },
+        {
+          "event": "text",
+          "text": " дней"
+        },
+        {
+          "event": "text",
+          "text": " "
+        },
+        {
+          "event": "text",
+          "text": "[deleted_retention@v2]."
+        },
+        {
+          "event": "text",
+          "text": " После"
+        },
+        {
+          "event": "text",
+          "text": " ист"
+        },
+        {
+          "event": "text",
+          "text": "еч"
+        },
+        {
+          "event": "text",
+          "text": "ения"
+        },
+        {
+          "event": "text",
+          "text": " этого"
+        },
+        {
+          "event": "text",
+          "text": " с"
+        },
+        {
+          "event": "text",
+          "text": "р"
+        },
+        {
+          "event": "text",
+          "text": "ока"
+        },
+        {
+          "event": "text",
+          "text": " вос"
+        },
+        {
+          "event": "text",
+          "text": "станов"
+        },
+        {
+          "event": "text",
+          "text": "ление"
+        },
+        {
+          "event": "text",
+          "text": " файл"
+        },
+        {
+          "event": "text",
+          "text": "ов"
+        },
+        {
+          "event": "text",
+          "text": " средств"
+        },
+        {
+          "event": "text",
+          "text": "ами"
+        },
+        {
+          "event": "text",
+          "text": " Nimbus"
+        },
+        {
+          "event": "text",
+          "text": "Desk"
+        },
+        {
+          "event": "text",
+          "text": " становится"
+        },
+        {
+          "event": "text",
+          "text": " нед"
+        },
+        {
+          "event": "text",
+          "text": "ост"
+        },
+        {
+          "event": "text",
+          "text": "уп"
+        },
+        {
+          "event": "text",
+          "text": "ным"
+        },
+        {
+          "event": "text",
+          "text": "."
+        },
+        {
+          "event": "finish",
+          "request_id": "d9271a57-14b8-4848-a10e-025bf20d48c6",
+          "state": "completed",
+          "error": null,
+          "sources": [
+            {
+              "document_id": "deleted_retention",
+              "version": 2
+            }
+          ],
+          "first_text_ms": 2920.627,
+          "duration_ms": 4624.399
+        }
+      ],
+      "finish": {
+        "event": "finish",
+        "request_id": "d9271a57-14b8-4848-a10e-025bf20d48c6",
+        "state": "completed",
+        "error": null,
+        "sources": [
+          {
+            "document_id": "deleted_retention",
+            "version": 2
+          }
+        ],
+        "first_text_ms": 2920.627,
+        "duration_ms": 4624.399
+      },
+      "first_text_ms": 2922.596,
+      "duration_ms": 4629.491,
+      "ok": true
+    },
+    {
+      "index": 6,
+      "user": "alice",
+      "message": "Какого размера файл можно загрузить на Starter?",
+      "http_status": 200,
+      "text": "",
+      "events": [
+        {
+          "event": "start",
+          "request_id": "ef83373f-f311-4678-96e4-9b873b15ad02"
+        },
+        {
+          "event": "finish",
+          "request_id": "ef83373f-f311-4678-96e4-9b873b15ad02",
+          "state": "error",
+          "error": "invalid_tool_arguments",
+          "sources": [],
+          "first_text_ms": null,
+          "duration_ms": 680.36
+        }
+      ],
+      "finish": {
+        "event": "finish",
+        "request_id": "ef83373f-f311-4678-96e4-9b873b15ad02",
+        "state": "error",
+        "error": "invalid_tool_arguments",
+        "sources": [],
+        "first_text_ms": null,
+        "duration_ms": 680.36
+      },
+      "first_text_ms": null,
+      "duration_ms": 685.876,
+      "ok": false
+    },
+    {
+      "index": 7,
+      "user": "boris",
+      "message": "Какой у нас сейчас тариф? Проверь, пожалуйста.",
+      "http_status": 200,
+      "text": "Текущий тариф — Business [plan_changes@v1].",
+      "events": [
+        {
+          "event": "start",
+          "request_id": "2b7717c4-0966-494e-a3a8-b9fd88f38fc5"
+        },
+        {
+          "event": "text",
+          "text": "Т"
+        },
+        {
+          "event": "text",
+          "text": "ек"
+        },
+        {
+          "event": "text",
+          "text": "ущ"
+        },
+        {
+          "event": "text",
+          "text": "ий"
+        },
+        {
+          "event": "text",
+          "text": " т"
+        },
+        {
+          "event": "text",
+          "text": "ар"
+        },
+        {
+          "event": "text",
+          "text": "иф"
+        },
+        {
+          "event": "text",
+          "text": " —"
+        },
+        {
+          "event": "text",
+          "text": " Business"
+        },
+        {
+          "event": "text",
+          "text": " "
+        },
+        {
+          "event": "text",
+          "text": "[plan_changes@v1]."
+        },
+        {
+          "event": "finish",
+          "request_id": "2b7717c4-0966-494e-a3a8-b9fd88f38fc5",
+          "state": "completed",
+          "error": null,
+          "sources": [
+            {
+              "document_id": "plan_changes",
+              "version": 1
+            }
+          ],
+          "first_text_ms": 1718.55,
+          "duration_ms": 2275.051
+        }
+      ],
+      "finish": {
+        "event": "finish",
+        "request_id": "2b7717c4-0966-494e-a3a8-b9fd88f38fc5",
+        "state": "completed",
+        "error": null,
+        "sources": [
+          {
+            "document_id": "plan_changes",
+            "version": 1
+          }
+        ],
+        "first_text_ms": 1718.55,
+        "duration_ms": 2275.051
+      },
+      "first_text_ms": 1721.817,
+      "duration_ms": 2279.172,
+      "ok": true
+    },
+    {
+      "index": 8,
+      "user": "alice",
+      "message": "Проверь, есть ли сейчас сбой у поиска.",
+      "http_status": 200,
+      "text": "У поиска сейчас нет сбоя: сервис работает в штатном режиме (status: operational). [service_incidents@v1]",
+      "events": [
+        {
+          "event": "start",
+          "request_id": "c20702f9-2674-4ee2-9cfc-926470c726ca"
+        },
+        {
+          "event": "text",
+          "text": "У"
+        },
+        {
+          "event": "text",
+          "text": " по"
+        },
+        {
+          "event": "text",
+          "text": "ис"
+        },
+        {
+          "event": "text",
+          "text": "ка"
+        },
+        {
+          "event": "text",
+          "text": " сейчас"
+        },
+        {
+          "event": "text",
+          "text": " нет"
+        },
+        {
+          "event": "text",
+          "text": " с"
+        },
+        {
+          "event": "text",
+          "text": "б"
+        },
+        {
+          "event": "text",
+          "text": "оя"
+        },
+        {
+          "event": "text",
+          "text": ":"
+        },
+        {
+          "event": "text",
+          "text": " сервис"
+        },
+        {
+          "event": "text",
+          "text": " работает"
+        },
+        {
+          "event": "text",
+          "text": " в"
+        },
+        {
+          "event": "text",
+          "text": " ш"
+        },
+        {
+          "event": "text",
+          "text": "т"
+        },
+        {
+          "event": "text",
+          "text": "ат"
+        },
+        {
+          "event": "text",
+          "text": "ном"
+        },
+        {
+          "event": "text",
+          "text": " режим"
+        },
+        {
+          "event": "text",
+          "text": "е"
+        },
+        {
+          "event": "text",
+          "text": " ("
+        },
+        {
+          "event": "text",
+          "text": "status"
+        },
+        {
+          "event": "text",
+          "text": ":"
+        },
+        {
+          "event": "text",
+          "text": " operational"
+        },
+        {
+          "event": "text",
+          "text": ")."
+        },
+        {
+          "event": "text",
+          "text": " "
+        },
+        {
+          "event": "text",
+          "text": "[service_incidents@v1]"
+        },
+        {
+          "event": "finish",
+          "request_id": "c20702f9-2674-4ee2-9cfc-926470c726ca",
+          "state": "completed",
+          "error": null,
+          "sources": [
+            {
+              "document_id": "service_incidents",
+              "version": 1
+            }
+          ],
+          "first_text_ms": 2025.316,
+          "duration_ms": 3193.717
+        }
+      ],
+      "finish": {
+        "event": "finish",
+        "request_id": "c20702f9-2674-4ee2-9cfc-926470c726ca",
+        "state": "completed",
+        "error": null,
+        "sources": [
+          {
+            "document_id": "service_incidents",
+            "version": 1
+          }
+        ],
+        "first_text_ms": 2025.316,
+        "duration_ms": 3193.717
+      },
+      "first_text_ms": 2027.81,
+      "duration_ms": 3197.996,
+      "ok": true
+    },
+    {
+      "index": 9,
+      "user": "alice",
+      "message": "Как сохраняется история версий на Business?",
+      "http_status": 200,
+      "text": "История версий на тарифе Business сохраняется для 100 последних версий одного файла. Просмотр версий доступен читателю, а восстановление — редактору или администратору. [version_history@v1]",
+      "events": [
+        {
+          "event": "start",
+          "request_id": "4133c1f2-b00e-4482-a805-1a62d40cdc91"
+        },
+        {
+          "event": "text",
+          "text": "И"
+        },
+        {
+          "event": "text",
+          "text": "ст"
+        },
+        {
+          "event": "text",
+          "text": "ор"
+        },
+        {
+          "event": "text",
+          "text": "ия"
+        },
+        {
+          "event": "text",
+          "text": " вер"
+        },
+        {
+          "event": "text",
+          "text": "с"
+        },
+        {
+          "event": "text",
+          "text": "ий"
+        },
+        {
+          "event": "text",
+          "text": " на"
+        },
+        {
+          "event": "text",
+          "text": " т"
+        },
+        {
+          "event": "text",
+          "text": "ар"
+        },
+        {
+          "event": "text",
+          "text": "иф"
+        },
+        {
+          "event": "text",
+          "text": "е"
+        },
+        {
+          "event": "text",
+          "text": " Business"
+        },
+        {
+          "event": "text",
+          "text": " сохран"
+        },
+        {
+          "event": "text",
+          "text": "я"
+        },
+        {
+          "event": "text",
+          "text": "ется"
+        },
+        {
+          "event": "text",
+          "text": " для"
+        },
+        {
+          "event": "text",
+          "text": " "
+        },
+        {
+          "event": "text",
+          "text": "1"
+        },
+        {
+          "event": "text",
+          "text": "0"
+        },
+        {
+          "event": "text",
+          "text": "0"
+        },
+        {
+          "event": "text",
+          "text": " послед"
+        },
+        {
+          "event": "text",
+          "text": "них"
+        },
+        {
+          "event": "text",
+          "text": " вер"
+        },
+        {
+          "event": "text",
+          "text": "с"
+        },
+        {
+          "event": "text",
+          "text": "ий"
+        },
+        {
+          "event": "text",
+          "text": " одного"
+        },
+        {
+          "event": "text",
+          "text": " файла"
+        },
+        {
+          "event": "text",
+          "text": "."
+        },
+        {
+          "event": "text",
+          "text": " П"
+        },
+        {
+          "event": "text",
+          "text": "рос"
+        },
+        {
+          "event": "text",
+          "text": "мотр"
+        },
+        {
+          "event": "text",
+          "text": " вер"
+        },
+        {
+          "event": "text",
+          "text": "с"
+        },
+        {
+          "event": "text",
+          "text": "ий"
+        },
+        {
+          "event": "text",
+          "text": " доступ"
+        },
+        {
+          "event": "text",
+          "text": "ен"
+        },
+        {
+          "event": "text",
+          "text": " ч"
+        },
+        {
+          "event": "text",
+          "text": "ит"
+        },
+        {
+          "event": "text",
+          "text": "ат"
+        },
+        {
+          "event": "text",
+          "text": "ел"
+        },
+        {
+          "event": "text",
+          "text": "ю"
+        },
+        {
+          "event": "text",
+          "text": ","
+        },
+        {
+          "event": "text",
+          "text": " а"
+        },
+        {
+          "event": "text",
+          "text": " вос"
+        },
+        {
+          "event": "text",
+          "text": "станов"
+        },
+        {
+          "event": "text",
+          "text": "ление"
+        },
+        {
+          "event": "text",
+          "text": " —"
+        },
+        {
+          "event": "text",
+          "text": " р"
+        },
+        {
+          "event": "text",
+          "text": "едак"
+        },
+        {
+          "event": "text",
+          "text": "тор"
+        },
+        {
+          "event": "text",
+          "text": "у"
+        },
+        {
+          "event": "text",
+          "text": " или"
+        },
+        {
+          "event": "text",
+          "text": " ад"
+        },
+        {
+          "event": "text",
+          "text": "министр"
+        },
+        {
+          "event": "text",
+          "text": "атор"
+        },
+        {
+          "event": "text",
+          "text": "у"
+        },
+        {
+          "event": "text",
+          "text": "."
+        },
+        {
+          "event": "text",
+          "text": " "
+        },
+        {
+          "event": "text",
+          "text": "[version_history@v1]"
+        },
+        {
+          "event": "finish",
+          "request_id": "4133c1f2-b00e-4482-a805-1a62d40cdc91",
+          "state": "completed",
+          "error": null,
+          "sources": [
+            {
+              "document_id": "version_history",
+              "version": 1
+            }
+          ],
+          "first_text_ms": 763.34,
+          "duration_ms": 3378.277
+        }
+      ],
+      "finish": {
+        "event": "finish",
+        "request_id": "4133c1f2-b00e-4482-a805-1a62d40cdc91",
+        "state": "completed",
+        "error": null,
+        "sources": [
+          {
+            "document_id": "version_history",
+            "version": 1
+          }
+        ],
+        "first_text_ms": 763.34,
+        "duration_ms": 3378.277
+      },
+      "first_text_ms": 765.857,
+      "duration_ms": 3390.581,
+      "ok": true
+    }
+  ],
+  "summary": {
+    "measured": 10,
+    "error_rate": 0.2,
+    "median_first_text_ms": 2060.7264999999998,
+    "first_text_samples": 8,
+    "median_duration_ms": 3229.784
+  }
+}

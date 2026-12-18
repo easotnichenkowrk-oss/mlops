@@ -1,0 +1,93 @@
+#1 [internal] load local bake definitions
+#1 reading from stdin 998B done
+#1 DONE 0.0s
+
+#2 [internal] load build definition from Dockerfile
+#2 transferring dockerfile: 461B done
+#2 DONE 0.0s
+
+#3 [internal] load metadata for docker.io/library/python:3.12.12-slim-bookworm@sha256:593bd06efe90efa80dc4eee3948be7c0fde4134606dd40d8dd8dbcade98e669c
+#3 DONE 0.0s
+
+#4 [internal] load .dockerignore
+#4 transferring context: 95B done
+#4 DONE 0.0s
+
+#5 [internal] load build context
+#5 transferring context: 8.27kB done
+#5 DONE 0.0s
+
+#6 [1/9] FROM docker.io/library/python:3.12.12-slim-bookworm@sha256:593bd06efe90efa80dc4eee3948be7c0fde4134606dd40d8dd8dbcade98e669c
+#6 resolve docker.io/library/python:3.12.12-slim-bookworm@sha256:593bd06efe90efa80dc4eee3948be7c0fde4134606dd40d8dd8dbcade98e669c done
+#6 DONE 0.0s
+
+#7 [3/9] COPY requirements.lock ./
+#7 CACHED
+
+#8 [2/9] WORKDIR /app
+#8 CACHED
+
+#9 [4/9] RUN pip install --no-cache-dir --no-deps -r requirements.lock
+#9 CACHED
+
+#10 [5/9] COPY nimbus nimbus
+#10 DONE 0.0s
+
+#11 [6/9] COPY config config
+#11 DONE 0.0s
+
+#12 [7/9] COPY prompts prompts
+#12 DONE 0.0s
+
+#13 [8/9] COPY data data
+#13 DONE 0.0s
+
+#14 [9/9] COPY tests tests
+#14 DONE 0.0s
+
+#15 exporting to image
+#15 exporting layers 0.0s done
+#15 exporting manifest sha256:45eec99a53a9f5184b37c9446186e9a1059a5098fba6400256ee14dd9c61f89f done
+#15 exporting config sha256:e552908aae930fa2de122d21163420b0dd011a73368701169dbe0f61de6703d5 done
+#15 exporting attestation manifest sha256:c8180bde97f4d21ad867f9d0125c4a68ae6ed6ade341765627dc5551858774a8 done
+#15 exporting manifest list sha256:0552824a2aae42f2d102804f08fc3e5e6c7374e266920b07705ea4c692ec1e81 done
+#15 naming to docker.io/library/nimbusdesk-local-hw3:1 done
+#15 unpacking to docker.io/library/nimbusdesk-local-hw3:1 0.0s done
+#15 DONE 0.1s
+
+#16 resolving provenance for metadata file
+#16 DONE 0.0s
+ nimbusdesk-local-hw3:1  Built
+ Container nimbusdesk-hw3-contract-postgres-1  Running
+ Container nimbusdesk-hw3-contract-fake-1  Recreate
+ Container nimbusdesk-hw3-contract-domain-1  Recreate
+ Container nimbusdesk-hw3-contract-domain-1  Recreated
+ Container nimbusdesk-hw3-contract-fake-1  Recreated
+ Container nimbusdesk-hw3-contract-agent-1  Recreate
+ Container nimbusdesk-hw3-contract-agent-1  Recreated
+ Container nimbusdesk-hw3-contract-postgres-1  Waiting
+ Container nimbusdesk-hw3-contract-fake-1  Starting
+ Container nimbusdesk-hw3-contract-fake-1  Started
+ Container nimbusdesk-hw3-contract-postgres-1  Healthy
+ Container nimbusdesk-hw3-contract-domain-1  Starting
+ Container nimbusdesk-hw3-contract-domain-1  Started
+ Container nimbusdesk-hw3-contract-fake-1  Waiting
+ Container nimbusdesk-hw3-contract-postgres-1  Waiting
+ Container nimbusdesk-hw3-contract-domain-1  Waiting
+ Container nimbusdesk-hw3-contract-postgres-1  Healthy
+ Container nimbusdesk-hw3-contract-fake-1  Healthy
+ Container nimbusdesk-hw3-contract-domain-1  Healthy
+ Container nimbusdesk-hw3-contract-agent-1  Starting
+ Container nimbusdesk-hw3-contract-agent-1  Started
+ Container nimbusdesk-hw3-contract-agent-1  Waiting
+ Container nimbusdesk-hw3-contract-postgres-1  Waiting
+ Container nimbusdesk-hw3-contract-domain-1  Waiting
+ Container nimbusdesk-hw3-contract-fake-1  Waiting
+ Container nimbusdesk-hw3-contract-postgres-1  Healthy
+ Container nimbusdesk-hw3-contract-fake-1  Healthy
+ Container nimbusdesk-hw3-contract-domain-1  Healthy
+ Container nimbusdesk-hw3-contract-agent-1  Healthy
+----------------------------------------------------------------------
+Ran 11 tests in 0.232s
+
+OK

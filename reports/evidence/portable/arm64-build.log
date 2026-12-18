@@ -1,0 +1,104 @@
+#1 [internal] load local bake definitions
+#1 reading from stdin 1.01kB done
+#1 DONE 0.0s
+
+#2 [internal] load build definition from Dockerfile
+#2 transferring dockerfile: 461B done
+#2 DONE 0.0s
+
+#3 [internal] load metadata for docker.io/library/python:3.12.12-slim-bookworm@sha256:593bd06efe90efa80dc4eee3948be7c0fde4134606dd40d8dd8dbcade98e669c
+#3 DONE 0.0s
+
+#4 [internal] load .dockerignore
+#4 transferring context: 95B done
+#4 DONE 0.0s
+
+#5 [internal] load build context
+#5 transferring context: 1.24kB done
+#5 DONE 0.0s
+
+#6 [1/9] FROM docker.io/library/python:3.12.12-slim-bookworm@sha256:593bd06efe90efa80dc4eee3948be7c0fde4134606dd40d8dd8dbcade98e669c
+#6 resolve docker.io/library/python:3.12.12-slim-bookworm@sha256:593bd06efe90efa80dc4eee3948be7c0fde4134606dd40d8dd8dbcade98e669c done
+#6 DONE 0.0s
+
+#7 [6/9] COPY config config
+#7 CACHED
+
+#8 [2/9] WORKDIR /app
+#8 CACHED
+
+#9 [5/9] COPY nimbus nimbus
+#9 CACHED
+
+#10 [7/9] COPY prompts prompts
+#10 CACHED
+
+#11 [8/9] COPY data data
+#11 CACHED
+
+#12 [4/9] RUN pip install --no-cache-dir --no-deps -r requirements.lock
+#12 CACHED
+
+#13 [3/9] COPY requirements.lock ./
+#13 CACHED
+
+#14 [9/9] COPY tests tests
+#14 CACHED
+
+#15 exporting to image
+#15 exporting layers done
+#15 exporting manifest sha256:761f1d2c30c0859f849f19d23addeb9a4b1e1f7e7384a9d9bae168d941ce889d done
+#15 exporting config sha256:bf84aa8a2e763d0d4214c9b12251c53073143a18dc4a1f7517a162a32fb395d6 done
+#15 exporting attestation manifest sha256:7ea78227d36c16d0b2b7a9307b386b44c72b0d0e20be39eecdf81aa228c16af5 done
+#15 exporting manifest list sha256:4ad5ef8ce6d3b108c0afe4f87c5eb0dfb8d223c95faa93316d54c449880010e3 done
+#15 naming to docker.io/library/nimbusdesk-portable-check:1 done
+#15 unpacking to docker.io/library/nimbusdesk-portable-check:1 done
+#15 DONE 0.0s
+
+#16 resolving provenance for metadata file
+#16 DONE 0.0s
+ nimbusdesk-portable-check:1  Built
+ Network nimbusdesk-hw3-portable-check_default  Creating
+ Network nimbusdesk-hw3-portable-check_default  Created
+ Volume nimbusdesk-hw3-portable-check_database  Creating
+ Volume nimbusdesk-hw3-portable-check_database  Created
+ Container nimbusdesk-hw3-portable-check-postgres-1  Creating
+ Container nimbusdesk-hw3-portable-check-qwen-1  Creating
+ Container nimbusdesk-hw3-portable-check-bge-1  Creating
+ Container nimbusdesk-hw3-portable-check-bge-1  Created
+ Container nimbusdesk-hw3-portable-check-qwen-1  Created
+ Container nimbusdesk-hw3-portable-check-postgres-1  Created
+ Container nimbusdesk-hw3-portable-check-domain-1  Creating
+ Container nimbusdesk-hw3-portable-check-domain-1  Created
+ Container nimbusdesk-hw3-portable-check-agent-1  Creating
+ Container nimbusdesk-hw3-portable-check-agent-1  Created
+ Container nimbusdesk-hw3-portable-check-bge-1  Starting
+ Container nimbusdesk-hw3-portable-check-postgres-1  Starting
+ Container nimbusdesk-hw3-portable-check-qwen-1  Starting
+ Container nimbusdesk-hw3-portable-check-postgres-1  Started
+ Container nimbusdesk-hw3-portable-check-postgres-1  Waiting
+ Container nimbusdesk-hw3-portable-check-qwen-1  Started
+ Container nimbusdesk-hw3-portable-check-bge-1  Started
+ Container nimbusdesk-hw3-portable-check-postgres-1  Healthy
+ Container nimbusdesk-hw3-portable-check-domain-1  Starting
+ Container nimbusdesk-hw3-portable-check-domain-1  Started
+ Container nimbusdesk-hw3-portable-check-domain-1  Waiting
+ Container nimbusdesk-hw3-portable-check-bge-1  Waiting
+ Container nimbusdesk-hw3-portable-check-qwen-1  Waiting
+ Container nimbusdesk-hw3-portable-check-postgres-1  Waiting
+ Container nimbusdesk-hw3-portable-check-postgres-1  Healthy
+ Container nimbusdesk-hw3-portable-check-bge-1  Healthy
+ Container nimbusdesk-hw3-portable-check-domain-1  Healthy
+ Container nimbusdesk-hw3-portable-check-qwen-1  Healthy
+ Container nimbusdesk-hw3-portable-check-agent-1  Starting
+ Container nimbusdesk-hw3-portable-check-agent-1  Started
+ Container nimbusdesk-hw3-portable-check-bge-1  Waiting
+ Container nimbusdesk-hw3-portable-check-postgres-1  Waiting
+ Container nimbusdesk-hw3-portable-check-domain-1  Waiting
+ Container nimbusdesk-hw3-portable-check-agent-1  Waiting
+ Container nimbusdesk-hw3-portable-check-qwen-1  Waiting
+ Container nimbusdesk-hw3-portable-check-qwen-1  Healthy
+ Container nimbusdesk-hw3-portable-check-domain-1  Healthy
+ Container nimbusdesk-hw3-portable-check-bge-1  Healthy
+ Container nimbusdesk-hw3-portable-check-postgres-1  Healthy
+ Container nimbusdesk-hw3-portable-check-agent-1  Healthy

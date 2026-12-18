@@ -1,0 +1,93 @@
+#1 [internal] load local bake definitions
+#1 reading from stdin 1.00kB done
+#1 DONE 0.0s
+
+#2 [internal] load build definition from Dockerfile
+#2 transferring dockerfile: 461B done
+#2 DONE 0.0s
+
+#3 [internal] load metadata for docker.io/library/python:3.12.12-slim-bookworm@sha256:593bd06efe90efa80dc4eee3948be7c0fde4134606dd40d8dd8dbcade98e669c
+#3 DONE 0.0s
+
+#4 [internal] load .dockerignore
+#4 transferring context: 95B done
+#4 DONE 0.0s
+
+#5 [internal] load build context
+#5 transferring context: 10.19kB done
+#5 DONE 0.0s
+
+#6 [1/9] FROM docker.io/library/python:3.12.12-slim-bookworm@sha256:593bd06efe90efa80dc4eee3948be7c0fde4134606dd40d8dd8dbcade98e669c
+#6 resolve docker.io/library/python:3.12.12-slim-bookworm@sha256:593bd06efe90efa80dc4eee3948be7c0fde4134606dd40d8dd8dbcade98e669c done
+#6 DONE 0.0s
+
+#7 [5/9] COPY nimbus nimbus
+#7 CACHED
+
+#8 [6/9] COPY config config
+#8 CACHED
+
+#9 [7/9] COPY prompts prompts
+#9 CACHED
+
+#10 [4/9] RUN pip install --no-cache-dir --no-deps -r requirements.lock
+#10 CACHED
+
+#11 [2/9] WORKDIR /app
+#11 CACHED
+
+#12 [3/9] COPY requirements.lock ./
+#12 CACHED
+
+#13 [8/9] COPY data data
+#13 CACHED
+
+#14 [9/9] COPY tests tests
+#14 DONE 0.3s
+
+#15 exporting to image
+#15 exporting layers 0.0s done
+#15 exporting manifest sha256:f33739653f7e49c089731e480a3a2fe825fadc6421259f2333ce10c5671a93d9 done
+#15 exporting config sha256:1e0f4ab31a76f9515080969ebda80b4a2456a7a01279287a860d720a8be83170 done
+#15 exporting attestation manifest sha256:e4766f6b8c2ace75db3bcda926ae7b7459974978f13a3c75158b7d63f9901f01 done
+#15 exporting manifest list sha256:38343beebdeefe1974c37c4c44eb47ca9e5a286aa6b6e46c8ca55cab2081da31 done
+#15 naming to docker.io/library/nimbusdesk-portable-check:1 done
+#15 unpacking to docker.io/library/nimbusdesk-portable-check:1 done
+#15 DONE 0.1s
+
+#16 resolving provenance for metadata file
+#16 DONE 0.0s
+ nimbusdesk-portable-check:1  Built
+ Container nimbusdesk-hw3-refs-test-postgres-1  Running
+ Container nimbusdesk-hw3-refs-test-fake-1  Recreate
+ Container nimbusdesk-hw3-refs-test-domain-1  Recreate
+ Container nimbusdesk-hw3-refs-test-domain-1  Recreated
+ Container nimbusdesk-hw3-refs-test-fake-1  Recreated
+ Container nimbusdesk-hw3-refs-test-agent-1  Recreate
+ Container nimbusdesk-hw3-refs-test-agent-1  Recreated
+ Container nimbusdesk-hw3-refs-test-postgres-1  Waiting
+ Container nimbusdesk-hw3-refs-test-fake-1  Starting
+ Container nimbusdesk-hw3-refs-test-fake-1  Started
+ Container nimbusdesk-hw3-refs-test-postgres-1  Healthy
+ Container nimbusdesk-hw3-refs-test-domain-1  Starting
+ Container nimbusdesk-hw3-refs-test-domain-1  Started
+ Container nimbusdesk-hw3-refs-test-domain-1  Waiting
+ Container nimbusdesk-hw3-refs-test-fake-1  Waiting
+ Container nimbusdesk-hw3-refs-test-postgres-1  Waiting
+ Container nimbusdesk-hw3-refs-test-postgres-1  Healthy
+ Container nimbusdesk-hw3-refs-test-fake-1  Healthy
+ Container nimbusdesk-hw3-refs-test-domain-1  Healthy
+ Container nimbusdesk-hw3-refs-test-agent-1  Starting
+ Container nimbusdesk-hw3-refs-test-agent-1  Started
+ Container nimbusdesk-hw3-refs-test-fake-1  Waiting
+ Container nimbusdesk-hw3-refs-test-agent-1  Waiting
+ Container nimbusdesk-hw3-refs-test-postgres-1  Waiting
+ Container nimbusdesk-hw3-refs-test-domain-1  Waiting
+ Container nimbusdesk-hw3-refs-test-fake-1  Healthy
+ Container nimbusdesk-hw3-refs-test-postgres-1  Healthy
+ Container nimbusdesk-hw3-refs-test-domain-1  Healthy
+ Container nimbusdesk-hw3-refs-test-agent-1  Healthy
+----------------------------------------------------------------------
+Ran 15 tests in 0.258s
+
+OK

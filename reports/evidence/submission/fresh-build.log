@@ -1,0 +1,102 @@
+#1 [internal] load local bake definitions
+#1 reading from stdin 1.07kB done
+#1 DONE 0.0s
+
+#2 [domain internal] load build definition from Dockerfile
+#2 transferring dockerfile: 461B done
+#2 DONE 0.0s
+
+#3 [agent internal] load metadata for docker.io/library/python:3.12.12-slim-bookworm@sha256:593bd06efe90efa80dc4eee3948be7c0fde4134606dd40d8dd8dbcade98e669c
+#3 DONE 0.0s
+
+#4 [agent internal] load .dockerignore
+#4 transferring context: 95B done
+#4 DONE 0.0s
+
+#5 [domain internal] load build context
+#5 transferring context: 134.83kB done
+#5 DONE 0.0s
+
+#6 [domain 1/9] FROM docker.io/library/python:3.12.12-slim-bookworm@sha256:593bd06efe90efa80dc4eee3948be7c0fde4134606dd40d8dd8dbcade98e669c
+#6 resolve docker.io/library/python:3.12.12-slim-bookworm@sha256:593bd06efe90efa80dc4eee3948be7c0fde4134606dd40d8dd8dbcade98e669c 0.0s done
+#6 DONE 0.0s
+
+#7 [agent 4/9] RUN pip install --no-cache-dir --no-deps -r requirements.lock
+#7 CACHED
+
+#8 [agent 6/9] COPY config config
+#8 CACHED
+
+#9 [agent 8/9] COPY data data
+#9 CACHED
+
+#10 [agent 3/9] COPY requirements.lock ./
+#10 CACHED
+
+#11 [agent 2/9] WORKDIR /app
+#11 CACHED
+
+#12 [agent 5/9] COPY nimbus nimbus
+#12 CACHED
+
+#13 [agent 7/9] COPY prompts prompts
+#13 CACHED
+
+#14 [domain 9/9] COPY tests tests
+#14 CACHED
+
+#15 [domain] exporting to image
+#15 exporting layers done
+#15 exporting manifest sha256:93b2f385a21e00a840615cc807c93bba5ed15b8161073b35bcaf0bcddfbd9f8b done
+#15 exporting config sha256:d2260d86a0b48adc49aaa8bbb424d84e5ff169c576655f0dd13afe623209a8a7 done
+#15 exporting attestation manifest sha256:67709a391d53d075d6f8fbe5c600a5058f716c7d3d158101b236e6b087618008 done
+#15 exporting manifest list sha256:58aaa2fd88f39aac905253505fec3b7bbf8f2a2a5001fd47bcf54398e2d0132c done
+#15 naming to docker.io/library/nimbusdesk-local-hw3:1 done
+#15 unpacking to docker.io/library/nimbusdesk-local-hw3:1 done
+#15 DONE 0.0s
+
+#16 [agent] exporting to image
+#16 exporting layers done
+#16 exporting manifest sha256:9a894c3c92a0e70175b9882f2125af9a5457cc30d2024bfb57f059cdd61c14c1 done
+#16 exporting config sha256:829f3e9b6f9a24df6c1fbfde7777541be1f62beaac57ccea118dc29c068bca43 done
+#16 exporting attestation manifest sha256:84d3d149cc5bdfde37fe4819a36b3c267667748952582cc8ac449bb0592b9d3b done
+#16 exporting manifest list sha256:6544733e03af376bd31ffa2a8b1ea6841927c7857ceb964ce6657903169489a3 done
+#16 naming to docker.io/library/nimbusdesk-local-hw3:1 done
+#16 unpacking to docker.io/library/nimbusdesk-local-hw3:1 done
+#16 DONE 0.1s
+
+#17 [agent] resolving provenance for metadata file
+#17 DONE 0.0s
+
+#18 [domain] resolving provenance for metadata file
+#18 DONE 0.0s
+ nimbusdesk-local-hw3:1  Built
+ nimbusdesk-local-hw3:1  Built
+ Network nimbusdesk-hw3-fresh-check_default  Creating
+ Network nimbusdesk-hw3-fresh-check_default  Created
+ Volume nimbusdesk-hw3-fresh-check_database  Creating
+ Volume nimbusdesk-hw3-fresh-check_database  Created
+ Container nimbusdesk-hw3-fresh-check-postgres-1  Creating
+ Container nimbusdesk-hw3-fresh-check-postgres-1  Created
+ Container nimbusdesk-hw3-fresh-check-domain-1  Creating
+ Container nimbusdesk-hw3-fresh-check-domain-1  Created
+ Container nimbusdesk-hw3-fresh-check-agent-1  Creating
+ Container nimbusdesk-hw3-fresh-check-agent-1  Created
+ Container nimbusdesk-hw3-fresh-check-postgres-1  Starting
+ Container nimbusdesk-hw3-fresh-check-postgres-1  Started
+ Container nimbusdesk-hw3-fresh-check-postgres-1  Waiting
+ Container nimbusdesk-hw3-fresh-check-postgres-1  Healthy
+ Container nimbusdesk-hw3-fresh-check-domain-1  Starting
+ Container nimbusdesk-hw3-fresh-check-domain-1  Started
+ Container nimbusdesk-hw3-fresh-check-domain-1  Waiting
+ Container nimbusdesk-hw3-fresh-check-postgres-1  Waiting
+ Container nimbusdesk-hw3-fresh-check-postgres-1  Healthy
+ Container nimbusdesk-hw3-fresh-check-domain-1  Healthy
+ Container nimbusdesk-hw3-fresh-check-agent-1  Starting
+ Container nimbusdesk-hw3-fresh-check-agent-1  Started
+ Container nimbusdesk-hw3-fresh-check-domain-1  Waiting
+ Container nimbusdesk-hw3-fresh-check-agent-1  Waiting
+ Container nimbusdesk-hw3-fresh-check-postgres-1  Waiting
+ Container nimbusdesk-hw3-fresh-check-domain-1  Healthy
+ Container nimbusdesk-hw3-fresh-check-postgres-1  Healthy
+ Container nimbusdesk-hw3-fresh-check-agent-1  Healthy

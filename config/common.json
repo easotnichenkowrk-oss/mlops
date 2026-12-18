@@ -1,0 +1,19 @@
+{
+  "chat_model": "qwen3-4b-instruct",
+  "embedding_model": "bge-m3",
+  "embedding_dimensions": 1024,
+  "candidate_pool": 10,
+  "document_limit": 4,
+  "chunk_chars": 650,
+  "memory_limit": 3,
+  "history_pairs": 3,
+  "context_chars": 15000,
+  "max_active": 4,
+  "chat_seconds": 120,
+  "dependency_seconds": 90,
+  "max_tools": 4,
+  "planner_tokens": 235,
+  "answer_tokens": 260,
+  "temperature": 0.0,
+  "seed": 42
+}

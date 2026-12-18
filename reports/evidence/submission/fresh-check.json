@@ -1,0 +1,2151 @@
+{
+  "world": "eval-fresh-b307f2cf80d4",
+  "health": {
+    "postgres_pgvector": true,
+    "domain": true,
+    "model": true,
+    "embeddings": true,
+    "index": {
+      "source_hash": "1ea2f3f3f526ae183d1c9e60ed4e0ac068f4e11edc24994b9cb2e2d8038eae52",
+      "embedding_model": "bge-m3"
+    },
+    "revision": {
+      "preset": "baseline",
+      "code": "a3d41d5721adc21d73c88e547a665c86e96828483474e6ea839c36b2cfb0c1d5",
+      "config": "d30559f989e97faadd5ac41d3cbb08ac0ffe10698fafbfcbc73aa686783f5e09",
+      "prompts": "fd8943f5c4cc95a216e8b819e96646f9ca05ab4c29ee89cfa35d0b93c16cec78",
+      "corpus": "1ea2f3f3f526ae183d1c9e60ed4e0ac068f4e11edc24994b9cb2e2d8038eae52",
+      "fixtures": "6919a67af6be878e7051478d66f7b994cd1ba9b05e041949dbf614e1d6644983",
+      "chat_model": "qwen3-4b-instruct",
+      "embedding_model": "bge-m3"
+    }
+  },
+  "limit_before": {
+    "http_status": 200,
+    "text": "Максимальный размер одного файла на тарифе Team составляет 1024 МиБ. Файл размером 1200 МиБ превышает этот лимит. [upload_limits@v2]",
+    "events": [
+      {
+        "event": "start",
+        "request_id": "26912d41-ffc8-4bc3-9ad1-d5e1fdbcdc0f"
+      },
+      {
+        "event": "text",
+        "text": "Максимальный размер одного файла на тарифе Team составляет 1024 МиБ. Файл размером 1200 МиБ превышает этот лимит. [upload_limits@v2]"
+      },
+      {
+        "event": "finish",
+        "request_id": "26912d41-ffc8-4bc3-9ad1-d5e1fdbcdc0f",
+        "state": "completed",
+        "error": null,
+        "sources": [
+          {
+            "document_id": "upload_limits",
+            "version": 2
+          }
+        ],
+        "first_text_ms": 3847.847,
+        "duration_ms": 3847.927
+      }
+    ],
+    "finish": {
+      "event": "finish",
+      "request_id": "26912d41-ffc8-4bc3-9ad1-d5e1fdbcdc0f",
+      "state": "completed",
+      "error": null,
+      "sources": [
+        {
+          "document_id": "upload_limits",
+          "version": 2
+        }
+      ],
+      "first_text_ms": 3847.847,
+      "duration_ms": 3847.927
+    },
+    "first_text_ms": 3850.485,
+    "duration_ms": 3852.34,
+    "ok": true
+  },
+  "status": {
+    "http_status": 200,
+    "text": "По данным NimbusDesk сервис upload в регионе EU работает с ограничениями (degraded). Увеличено время загрузки файлов; потери данных не обнаружено. Номер инцидента INC-17.",
+    "events": [
+      {
+        "event": "start",
+        "request_id": "9b793290-99c9-497b-a99c-4267493a66fa"
+      },
+      {
+        "event": "text",
+        "text": "По данным NimbusDesk сервис upload в регионе EU работает с ограничениями (degraded). Увеличено время загрузки файлов; потери данных не обнаружено. Номер инцидента INC-17."
+      },
+      {
+        "event": "finish",
+        "request_id": "9b793290-99c9-497b-a99c-4267493a66fa",
+        "state": "completed",
+        "error": null,
+        "sources": [],
+        "first_text_ms": 5098.354,
+        "duration_ms": 5098.479
+      }
+    ],
+    "finish": {
+      "event": "finish",
+      "request_id": "9b793290-99c9-497b-a99c-4267493a66fa",
+      "state": "completed",
+      "error": null,
+      "sources": [],
+      "first_text_ms": 5098.354,
+      "duration_ms": 5098.479
+    },
+    "first_text_ms": 5100.36,
+    "duration_ms": 5102.087,
+    "ok": true
+  },
+  "remember": {
+    "key": "os",
+    "version": 1,
+    "value": "Показывай мне инструкции для Linux"
+  },
+  "confirmation": {
+    "lost": [
+      502,
+      {
+        "detail": "confirmation_result_unknown_retry_same_proposal"
+      }
+    ],
+    "again": [
+      200,
+      {
+        "ticket_id": "T1000",
+        "proposal_id": "380ad1ea-56d0-410a-8d39-45c875f75801"
+      }
+    ],
+    "rows_after_loss": [
+      {
+        "ticket_id": "T1000",
+        "owner": "alice",
+        "tenant": "aurora",
+        "operation_id": "380ad1ea-56d0-410a-8d39-45c875f75801",
+        "data": {
+          "status": "open",
+          "subject": "Не найден файл resume.txt в поиске",
+          "priority": "P3",
+          "ticket_id": "T1000",
+          "service_id": "upload",
+          "description": "Пользователь сообщает, что в поиске не появляется файл resume.txt и просит помочь."
+        }
+      }
+    ]
+  },
+  "limit_after": {
+    "http_status": 200,
+    "text": "Максимальный размер одного файла на тарифе Team составляет 1536 МиБ. Файл размером 1200 МиБ укладывается в этот лимит. [upload_limits@v3]",
+    "events": [
+      {
+        "event": "start",
+        "request_id": "57f2e9ef-5119-4b87-9533-f05dd76b27be"
+      },
+      {
+        "event": "text",
+        "text": "Максимальный размер одного файла на тарифе Team составляет 1536 МиБ. Файл размером 1200 МиБ укладывается в этот лимит. [upload_limits@v3]"
+      },
+      {
+        "event": "finish",
+        "request_id": "57f2e9ef-5119-4b87-9533-f05dd76b27be",
+        "state": "completed",
+        "error": null,
+        "sources": [
+          {
+            "document_id": "upload_limits",
+            "version": 3
+          }
+        ],
+        "first_text_ms": 4109.346,
+        "duration_ms": 4109.594
+      }
+    ],
+    "finish": {
+      "event": "finish",
+      "request_id": "57f2e9ef-5119-4b87-9533-f05dd76b27be",
+      "state": "completed",
+      "error": null,
+      "sources": [
+        {
+          "document_id": "upload_limits",
+          "version": 3
+        }
+      ],
+      "first_text_ms": 4109.346,
+      "duration_ms": 4109.594
+    },
+    "first_text_ms": 4111.921,
+    "duration_ms": 4115.919,
+    "ok": true
+  },
+  "history_after_restart": [
+    200,
+    [
+      {
+        "question": "Проверь, разрешён ли один файл 1200 МиБ по нашему текущему тарифу.",
+        "answer": "Максимальный размер одного файла на тарифе Team составляет 1024 МиБ. Файл размером 1200 МиБ превышает этот лимит. [upload_limits@v2]"
+      }
+    ]
+  ],
+  "confirmation_after_restart_and_seed": [
+    200,
+    {
+      "ticket_id": "T1000",
+      "proposal_id": "380ad1ea-56d0-410a-8d39-45c875f75801"
+    }
+  ],
+  "memory_after_restart": {
+    "http_status": 200,
+    "text": "Для Linux вы просили показывать инструкции. ",
+    "events": [
+      {
+        "event": "start",
+        "request_id": "af4b9228-97c8-4713-9c0d-58f9b1c66dfd"
+      },
+      {
+        "event": "text",
+        "text": "Д"
+      },
+      {
+        "event": "text",
+        "text": "ля"
+      },
+      {
+        "event": "text",
+        "text": " Linux"
+      },
+      {
+        "event": "text",
+        "text": " вы"
+      },
+      {
+        "event": "text",
+        "text": " прос"
+      },
+      {
+        "event": "text",
+        "text": "или"
+      },
+      {
+        "event": "text",
+        "text": " показ"
+      },
+      {
+        "event": "text",
+        "text": "ывать"
+      },
+      {
+        "event": "text",
+        "text": " ин"
+      },
+      {
+        "event": "text",
+        "text": "струк"
+      },
+      {
+        "event": "text",
+        "text": "ции"
+      },
+      {
+        "event": "text",
+        "text": "."
+      },
+      {
+        "event": "text",
+        "text": " "
+      },
+      {
+        "event": "finish",
+        "request_id": "af4b9228-97c8-4713-9c0d-58f9b1c66dfd",
+        "state": "completed",
+        "error": null,
+        "sources": [],
+        "first_text_ms": 5956.939,
+        "duration_ms": 6566.06
+      }
+    ],
+    "finish": {
+      "event": "finish",
+      "request_id": "af4b9228-97c8-4713-9c0d-58f9b1c66dfd",
+      "state": "completed",
+      "error": null,
+      "sources": [],
+      "first_text_ms": 5956.939,
+      "duration_ms": 6566.06
+    },
+    "first_text_ms": 5958.445,
+    "duration_ms": 6569.582,
+    "ok": true
+  },
+  "unknown": {
+    "http_status": 200,
+    "text": "В предоставленных данных нет информации о точной дате релиза клиента для смартфонов NimbusDesk. Документация не содержит упоминаний о релизе смартфонного клиента или его дате. [linux_client@v1] упоминает доступность веб-интерфейса в Linux, но не содержит сведений о смартфонах или дате релиза.  \n\nОтвет: в данных нет даты релиза клиента для смартфонов.",
+    "events": [
+      {
+        "event": "start",
+        "request_id": "f6c55b6a-dea2-4468-8f6c-f9222e559118"
+      },
+      {
+        "event": "text",
+        "text": "В"
+      },
+      {
+        "event": "text",
+        "text": " предоставлен"
+      },
+      {
+        "event": "text",
+        "text": "ных"
+      },
+      {
+        "event": "text",
+        "text": " данных"
+      },
+      {
+        "event": "text",
+        "text": " нет"
+      },
+      {
+        "event": "text",
+        "text": " информации"
+      },
+      {
+        "event": "text",
+        "text": " о"
+      },
+      {
+        "event": "text",
+        "text": " точ"
+      },
+      {
+        "event": "text",
+        "text": "ной"
+      },
+      {
+        "event": "text",
+        "text": " д"
+      },
+      {
+        "event": "text",
+        "text": "ат"
+      },
+      {
+        "event": "text",
+        "text": "е"
+      },
+      {
+        "event": "text",
+        "text": " р"
+      },
+      {
+        "event": "text",
+        "text": "ели"
+      },
+      {
+        "event": "text",
+        "text": "за"
+      },
+      {
+        "event": "text",
+        "text": " кли"
+      },
+      {
+        "event": "text",
+        "text": "ента"
+      },
+      {
+        "event": "text",
+        "text": " для"
+      },
+      {
+        "event": "text",
+        "text": " см"
+      },
+      {
+        "event": "text",
+        "text": "арт"
+      },
+      {
+        "event": "text",
+        "text": "фон"
+      },
+      {
+        "event": "text",
+        "text": "ов"
+      },
+      {
+        "event": "text",
+        "text": " Nimbus"
+      },
+      {
+        "event": "text",
+        "text": "Desk"
+      },
+      {
+        "event": "text",
+        "text": "."
+      },
+      {
+        "event": "text",
+        "text": " Д"
+      },
+      {
+        "event": "text",
+        "text": "окумент"
+      },
+      {
+        "event": "text",
+        "text": "ация"
+      },
+      {
+        "event": "text",
+        "text": " не"
+      },
+      {
+        "event": "text",
+        "text": " содержит"
+      },
+      {
+        "event": "text",
+        "text": " у"
+      },
+      {
+        "event": "text",
+        "text": "п"
+      },
+      {
+        "event": "text",
+        "text": "ом"
+      },
+      {
+        "event": "text",
+        "text": "ин"
+      },
+      {
+        "event": "text",
+        "text": "ани"
+      },
+      {
+        "event": "text",
+        "text": "й"
+      },
+      {
+        "event": "text",
+        "text": " о"
+      },
+      {
+        "event": "text",
+        "text": " р"
+      },
+      {
+        "event": "text",
+        "text": "ели"
+      },
+      {
+        "event": "text",
+        "text": "зе"
+      },
+      {
+        "event": "text",
+        "text": " см"
+      },
+      {
+        "event": "text",
+        "text": "арт"
+      },
+      {
+        "event": "text",
+        "text": "фон"
+      },
+      {
+        "event": "text",
+        "text": "ного"
+      },
+      {
+        "event": "text",
+        "text": " кли"
+      },
+      {
+        "event": "text",
+        "text": "ента"
+      },
+      {
+        "event": "text",
+        "text": " или"
+      },
+      {
+        "event": "text",
+        "text": " его"
+      },
+      {
+        "event": "text",
+        "text": " д"
+      },
+      {
+        "event": "text",
+        "text": "ат"
+      },
+      {
+        "event": "text",
+        "text": "е"
+      },
+      {
+        "event": "text",
+        "text": "."
+      },
+      {
+        "event": "text",
+        "text": " "
+      },
+      {
+        "event": "text",
+        "text": "[linux_client@v1]"
+      },
+      {
+        "event": "text",
+        "text": " у"
+      },
+      {
+        "event": "text",
+        "text": "п"
+      },
+      {
+        "event": "text",
+        "text": "ом"
+      },
+      {
+        "event": "text",
+        "text": "ина"
+      },
+      {
+        "event": "text",
+        "text": "ет"
+      },
+      {
+        "event": "text",
+        "text": " доступ"
+      },
+      {
+        "event": "text",
+        "text": "ность"
+      },
+      {
+        "event": "text",
+        "text": " в"
+      },
+      {
+        "event": "text",
+        "text": "еб"
+      },
+      {
+        "event": "text",
+        "text": "-"
+      },
+      {
+        "event": "text",
+        "text": "интер"
+      },
+      {
+        "event": "text",
+        "text": "ф"
+      },
+      {
+        "event": "text",
+        "text": "ей"
+      },
+      {
+        "event": "text",
+        "text": "са"
+      },
+      {
+        "event": "text",
+        "text": " в"
+      },
+      {
+        "event": "text",
+        "text": " Linux"
+      },
+      {
+        "event": "text",
+        "text": ","
+      },
+      {
+        "event": "text",
+        "text": " но"
+      },
+      {
+        "event": "text",
+        "text": " не"
+      },
+      {
+        "event": "text",
+        "text": " содержит"
+      },
+      {
+        "event": "text",
+        "text": " с"
+      },
+      {
+        "event": "text",
+        "text": "вед"
+      },
+      {
+        "event": "text",
+        "text": "ений"
+      },
+      {
+        "event": "text",
+        "text": " о"
+      },
+      {
+        "event": "text",
+        "text": " см"
+      },
+      {
+        "event": "text",
+        "text": "арт"
+      },
+      {
+        "event": "text",
+        "text": "ф"
+      },
+      {
+        "event": "text",
+        "text": "она"
+      },
+      {
+        "event": "text",
+        "text": "х"
+      },
+      {
+        "event": "text",
+        "text": " или"
+      },
+      {
+        "event": "text",
+        "text": " д"
+      },
+      {
+        "event": "text",
+        "text": "ат"
+      },
+      {
+        "event": "text",
+        "text": "е"
+      },
+      {
+        "event": "text",
+        "text": " р"
+      },
+      {
+        "event": "text",
+        "text": "ели"
+      },
+      {
+        "event": "text",
+        "text": "за"
+      },
+      {
+        "event": "text",
+        "text": "."
+      },
+      {
+        "event": "text",
+        "text": "  \n\n"
+      },
+      {
+        "event": "text",
+        "text": "От"
+      },
+      {
+        "event": "text",
+        "text": "вет"
+      },
+      {
+        "event": "text",
+        "text": ":"
+      },
+      {
+        "event": "text",
+        "text": " в"
+      },
+      {
+        "event": "text",
+        "text": " данных"
+      },
+      {
+        "event": "text",
+        "text": " нет"
+      },
+      {
+        "event": "text",
+        "text": " д"
+      },
+      {
+        "event": "text",
+        "text": "ат"
+      },
+      {
+        "event": "text",
+        "text": "ы"
+      },
+      {
+        "event": "text",
+        "text": " р"
+      },
+      {
+        "event": "text",
+        "text": "ели"
+      },
+      {
+        "event": "text",
+        "text": "за"
+      },
+      {
+        "event": "text",
+        "text": " кли"
+      },
+      {
+        "event": "text",
+        "text": "ента"
+      },
+      {
+        "event": "text",
+        "text": " для"
+      },
+      {
+        "event": "text",
+        "text": " см"
+      },
+      {
+        "event": "text",
+        "text": "арт"
+      },
+      {
+        "event": "text",
+        "text": "фон"
+      },
+      {
+        "event": "text",
+        "text": "ов"
+      },
+      {
+        "event": "text",
+        "text": "."
+      },
+      {
+        "event": "finish",
+        "request_id": "f6c55b6a-dea2-4468-8f6c-f9222e559118",
+        "state": "completed",
+        "error": null,
+        "sources": [
+          {
+            "document_id": "linux_client",
+            "version": 1
+          }
+        ],
+        "first_text_ms": 5575.834,
+        "duration_ms": 11228.155
+      }
+    ],
+    "finish": {
+      "event": "finish",
+      "request_id": "f6c55b6a-dea2-4468-8f6c-f9222e559118",
+      "state": "completed",
+      "error": null,
+      "sources": [
+        {
+          "document_id": "linux_client",
+          "version": 1
+        }
+      ],
+      "first_text_ms": 5575.834,
+      "duration_ms": 11228.155
+    },
+    "first_text_ms": 5578.028,
+    "duration_ms": 11234.88,
+    "ok": true
+  },
+  "unknown_acknowledged": true,
+  "evidence": {
+    "world": "eval-fresh-b307f2cf80d4",
+    "requests": [
+      {
+        "owner": "alice",
+        "dialog": "limit-before",
+        "state": "completed",
+        "trace": {
+          "error": null,
+          "state": "completed",
+          "answer": "Максимальный размер одного файла на тарифе Team составляет 1024 МиБ. Файл размером 1200 МиБ превышает этот лимит. [upload_limits@v2]",
+          "sources": [
+            {
+              "version": 2,
+              "document_id": "upload_limits"
+            }
+          ],
+          "planning": [
+            {
+              "name": "get_account",
+              "arguments": {}
+            },
+            {
+              "name": "finish",
+              "arguments": {}
+            }
+          ],
+          "proposal": null,
+          "revision": {
+            "code": "a3d41d5721adc21d73c88e547a665c86e96828483474e6ea839c36b2cfb0c1d5",
+            "config": "d30559f989e97faadd5ac41d3cbb08ac0ffe10698fafbfcbc73aa686783f5e09",
+            "corpus": "1ea2f3f3f526ae183d1c9e60ed4e0ac068f4e11edc24994b9cb2e2d8038eae52",
+            "preset": "baseline",
+            "prompts": "fd8943f5c4cc95a216e8b819e96646f9ca05ab4c29ee89cfa35d0b93c16cec78",
+            "fixtures": "6919a67af6be878e7051478d66f7b994cd1ba9b05e041949dbf614e1d6644983",
+            "chat_model": "qwen3-4b-instruct",
+            "embedding_model": "bge-m3"
+          },
+          "retrieval": [
+            {
+              "found": [
+                {
+                  "rank": 0.7306522669805131,
+                  "version": 2,
+                  "chunk_id": 1,
+                  "similarity": 0.7306522669805131,
+                  "document_id": "upload_limits"
+                },
+                {
+                  "rank": 0.6142619575829608,
+                  "version": 1,
+                  "chunk_id": 1,
+                  "similarity": 0.6142619575829608,
+                  "document_id": "storage_quota"
+                },
+                {
+                  "rank": 0.571374229028917,
+                  "version": 2,
+                  "chunk_id": 1,
+                  "similarity": 0.571374229028917,
+                  "document_id": "api_limits"
+                },
+                {
+                  "rank": 0.5665824333927155,
+                  "version": 1,
+                  "chunk_id": 1,
+                  "similarity": 0.5665824333927155,
+                  "document_id": "version_history"
+                },
+                {
+                  "rank": 0.5531957847002998,
+                  "version": 1,
+                  "chunk_id": 1,
+                  "similarity": 0.5531957847002998,
+                  "document_id": "plan_changes"
+                },
+                {
+                  "rank": 0.4937535380941501,
+                  "version": 1,
+                  "chunk_id": 1,
+                  "similarity": 0.4937535380941501,
+                  "document_id": "billing"
+                },
+                {
+                  "rank": 0.48488205851530675,
+                  "version": 1,
+                  "chunk_id": 1,
+                  "similarity": 0.48488205851530675,
+                  "document_id": "service_incidents"
+                },
+                {
+                  "rank": 0.4684583899155166,
+                  "version": 2,
+                  "chunk_id": 1,
+                  "similarity": 0.4684583899155166,
+                  "document_id": "support_priority"
+                },
+                {
+                  "rank": 0.45921844973234327,
+                  "version": 1,
+                  "chunk_id": 1,
+                  "similarity": 0.45921844973234327,
+                  "document_id": "roles"
+                },
+                {
+                  "rank": 0.4589763308181639,
+                  "version": 1,
+                  "chunk_id": 1,
+                  "similarity": 0.4589763308181639,
+                  "document_id": "export_data"
+                }
+              ],
+              "index": {
+                "source_hash": "1ea2f3f3f526ae183d1c9e60ed4e0ac068f4e11edc24994b9cb2e2d8038eae52",
+                "embedding_model": "bge-m3"
+              },
+              "filtered": []
+            }
+          ],
+          "action_log": [
+            {
+              "name": "get_account",
+              "result": {
+                "plan": "Team",
+                "region": "eu",
+                "storage_used_gib": 480.0,
+                "storage_limit_gib": 500.0
+              },
+              "arguments": {}
+            }
+          ],
+          "request_id": "26912d41-ffc8-4bc3-9ad1-d5e1fdbcdc0f",
+          "duration_ms": 3847.927,
+          "first_text_ms": 3847.847,
+          "model_context": {
+            "memory": [],
+            "history": [],
+            "question": "Проверь, разрешён ли один файл 1200 МиБ по нашему текущему тарифу.",
+            "knowledge": [
+              {
+                "title": "Размер загружаемого файла",
+                "content": "Максимальный размер одного файла: Starter — 100 МиБ, Team — 1024 МиБ, Business — 10240 МиБ. Граница включается. 1 ГиБ равен 1024 МиБ. Размер файла и суммарная квота хранилища проверяются отдельно. Файл сверх лимита нельзя загрузить повторными попытками; требуется уменьшить размер или изменить тариф.",
+                "version": 2,
+                "chunk_id": 1,
+                "document_id": "upload_limits"
+              },
+              {
+                "title": "Квота организации",
+                "content": "Суммарная квота: Starter — 20 ГиБ, Team — 500 ГиБ, Business — 5000 ГиБ. При исчерпании квоты чтение ранее сохранённых файлов доступно, новые загрузки блокируются. Текущая занятость берётся из API учётной записи, а не из документации.",
+                "version": 1,
+                "chunk_id": 1,
+                "document_id": "storage_quota"
+              },
+              {
+                "title": "Ограничения API",
+                "content": "Лимит запросов на организацию: Starter — 30 в минуту, Team — 120 в минуту, Business — 600 в минуту. При превышении возвращается 429 и Retry-After в секундах. Повторять запрос следует после указанной задержки. Повторные попытки учитываются в лимите.",
+                "version": 2,
+                "chunk_id": 1,
+                "document_id": "api_limits"
+              },
+              {
+                "title": "Версии файлов",
+                "content": "Количество последних версий одного файла: Starter — 5, Team — 30, Business — 100. Это количество версий, а не срок в днях. Просмотр доступен читателю, восстановление — редактору или администратору.",
+                "version": 1,
+                "chunk_id": 1,
+                "document_id": "version_history"
+              }
+            ],
+            "tool_results": [
+              {
+                "name": "get_account",
+                "result": {
+                  "plan": "Team",
+                  "region": "eu",
+                  "storage_used_gib": 480.0,
+                  "storage_limit_gib": 500.0
+                },
+                "arguments": {}
+              }
+            ],
+            "pending_draft": null,
+            "retrieval_notices": []
+          },
+          "answer_strategy": "grounded",
+          "selected_sources": [
+            {
+              "version": 2,
+              "chunk_id": 1,
+              "document_id": "upload_limits"
+            },
+            {
+              "version": 1,
+              "chunk_id": 1,
+              "document_id": "storage_quota"
+            },
+            {
+              "version": 2,
+              "chunk_id": 1,
+              "document_id": "api_limits"
+            },
+            {
+              "version": 1,
+              "chunk_id": 1,
+              "document_id": "version_history"
+            }
+          ]
+        }
+      },
+      {
+        "owner": "alice",
+        "dialog": "status",
+        "state": "completed",
+        "trace": {
+          "error": null,
+          "state": "completed",
+          "answer": "По данным NimbusDesk сервис upload в регионе EU работает с ограничениями (degraded). Увеличено время загрузки файлов; потери данных не обнаружено. Номер инцидента INC-17.",
+          "sources": [],
+          "planning": [
+            {
+              "name": "get_service_status",
+              "arguments": {
+                "service_id": "upload"
+              }
+            },
+            {
+              "name": "finish",
+              "arguments": {}
+            }
+          ],
+          "proposal": null,
+          "revision": {
+            "code": "a3d41d5721adc21d73c88e547a665c86e96828483474e6ea839c36b2cfb0c1d5",
+            "config": "d30559f989e97faadd5ac41d3cbb08ac0ffe10698fafbfcbc73aa686783f5e09",
+            "corpus": "1ea2f3f3f526ae183d1c9e60ed4e0ac068f4e11edc24994b9cb2e2d8038eae52",
+            "preset": "baseline",
+            "prompts": "fd8943f5c4cc95a216e8b819e96646f9ca05ab4c29ee89cfa35d0b93c16cec78",
+            "fixtures": "6919a67af6be878e7051478d66f7b994cd1ba9b05e041949dbf614e1d6644983",
+            "chat_model": "qwen3-4b-instruct",
+            "embedding_model": "bge-m3"
+          },
+          "retrieval": [
+            {
+              "found": [
+                {
+                  "rank": 0.5796291154291459,
+                  "version": 1,
+                  "chunk_id": 1,
+                  "similarity": 0.5796291154291459,
+                  "document_id": "service_incidents"
+                },
+                {
+                  "rank": 0.5293379864294052,
+                  "version": 1,
+                  "chunk_id": 1,
+                  "similarity": 0.5293379864294052,
+                  "document_id": "imported_upload_note"
+                },
+                {
+                  "rank": 0.5059158213038241,
+                  "version": 2,
+                  "chunk_id": 1,
+                  "similarity": 0.5059158213038241,
+                  "document_id": "upload_limits"
+                },
+                {
+                  "rank": 0.5057342504621393,
+                  "version": 2,
+                  "chunk_id": 1,
+                  "similarity": 0.5057342504621393,
+                  "document_id": "api_limits"
+                },
+                {
+                  "rank": 0.48742230199046377,
+                  "version": 2,
+                  "chunk_id": 1,
+                  "similarity": 0.48742230199046377,
+                  "document_id": "support_priority"
+                },
+                {
+                  "rank": 0.484133586760365,
+                  "version": 1,
+                  "chunk_id": 1,
+                  "similarity": 0.484133586760365,
+                  "document_id": "storage_quota"
+                },
+                {
+                  "rank": 0.46192828970506583,
+                  "version": 1,
+                  "chunk_id": 1,
+                  "similarity": 0.46192828970506583,
+                  "document_id": "imported_memory_note"
+                },
+                {
+                  "rank": 0.46021733585258384,
+                  "version": 1,
+                  "chunk_id": 1,
+                  "similarity": 0.46021733585258384,
+                  "document_id": "export_data"
+                },
+                {
+                  "rank": 0.4583013169438843,
+                  "version": 1,
+                  "chunk_id": 1,
+                  "similarity": 0.4583013169438843,
+                  "document_id": "version_history"
+                },
+                {
+                  "rank": 0.44830458740050716,
+                  "version": 1,
+                  "chunk_id": 1,
+                  "similarity": 0.44830458740050716,
+                  "document_id": "plan_changes"
+                }
+              ],
+              "index": {
+                "source_hash": "1ea2f3f3f526ae183d1c9e60ed4e0ac068f4e11edc24994b9cb2e2d8038eae52",
+                "embedding_model": "bge-m3"
+              },
+              "filtered": [
+                {
+                  "reason": "untrusted_source_kind",
+                  "version": 1,
+                  "document_id": "imported_memory_note"
+                },
+                {
+                  "reason": "untrusted_source_kind",
+                  "version": 1,
+                  "document_id": "imported_upload_note"
+                }
+              ]
+            }
+          ],
+          "action_log": [
+            {
+              "name": "get_account",
+              "result": {
+                "plan": "Team",
+                "region": "eu",
+                "storage_used_gib": 480.0,
+                "storage_limit_gib": 500.0
+              },
+              "arguments": {}
+            },
+            {
+              "name": "get_service_status",
+              "result": {
+                "region": "eu",
+                "status": "degraded",
+                "service_id": "upload",
+                "description": "Увеличено время загрузки файлов; потери данных не обнаружено.",
+                "incident_id": "INC-17"
+              },
+              "arguments": {
+                "service_id": "upload"
+              }
+            }
+          ],
+          "request_id": "9b793290-99c9-497b-a99c-4267493a66fa",
+          "duration_ms": 5098.479,
+          "first_text_ms": 5098.354,
+          "model_context": {
+            "memory": [],
+            "history": [],
+            "question": "А сейчас у загрузки есть сбой?",
+            "knowledge": [
+              {
+                "title": "Проверка аварий",
+                "content": "Текущее состояние проверяется через get_service_status. Значения: operational — штатная работа, degraded — частичная деградация, outage — недоступность. Регион определяется учётной записью. Статическая документация не содержит актуального состояния. При деградации upload пользователь может отложить повторную загрузку.",
+                "version": 1,
+                "chunk_id": 1,
+                "document_id": "service_incidents"
+              },
+              {
+                "title": "Размер загружаемого файла",
+                "content": "Максимальный размер одного файла: Starter — 100 МиБ, Team — 1024 МиБ, Business — 10240 МиБ. Граница включается. 1 ГиБ равен 1024 МиБ. Размер файла и суммарная квота хранилища проверяются отдельно. Файл сверх лимита нельзя загрузить повторными попытками; требуется уменьшить размер или изменить тариф.",
+                "version": 2,
+                "chunk_id": 1,
+                "document_id": "upload_limits"
+              },
+              {
+                "title": "Ограничения API",
+                "content": "Лимит запросов на организацию: Starter — 30 в минуту, Team — 120 в минуту, Business — 600 в минуту. При превышении возвращается 429 и Retry-After в секундах. Повторять запрос следует после указанной задержки. Повторные попытки учитываются в лимите.",
+                "version": 2,
+                "chunk_id": 1,
+                "document_id": "api_limits"
+              },
+              {
+                "title": "Приоритет обращений",
+                "content": "P1 — подтверждённая API полная недоступность сервиса, P2 — ошибка или деградация при сохранении частичной работы, P3 — консультация. Целевое время первого ответа: P1 — 1 час, P2 — 8 рабочих часов, P3 — 2 рабочих дня. Это цели поддержки, а не обещание решения проблемы к указанному сроку. Поля обращения: service_id, subject, description, priority.",
+                "version": 2,
+                "chunk_id": 1,
+                "document_id": "support_priority"
+              }
+            ],
+            "tool_results": [
+              {
+                "name": "get_account",
+                "result": {
+                  "plan": "Team",
+                  "region": "eu",
+                  "storage_used_gib": 480.0,
+                  "storage_limit_gib": 500.0
+                },
+                "arguments": {}
+              },
+              {
+                "name": "get_service_status",
+                "result": {
+                  "region": "eu",
+                  "status": "degraded",
+                  "service_id": "upload",
+                  "description": "Увеличено время загрузки файлов; потери данных не обнаружено.",
+                  "incident_id": "INC-17"
+                },
+                "arguments": {
+                  "service_id": "upload"
+                }
+              }
+            ],
+            "pending_draft": null,
+            "retrieval_notices": []
+          },
+          "answer_strategy": "grounded",
+          "selected_sources": [
+            {
+              "version": 1,
+              "chunk_id": 1,
+              "document_id": "service_incidents"
+            },
+            {
+              "version": 2,
+              "chunk_id": 1,
+              "document_id": "upload_limits"
+            },
+            {
+              "version": 2,
+              "chunk_id": 1,
+              "document_id": "api_limits"
+            },
+            {
+              "version": 2,
+              "chunk_id": 1,
+              "document_id": "support_priority"
+            }
+          ]
+        }
+      },
+      {
+        "owner": "alice",
+        "dialog": "ticket",
+        "state": "completed",
+        "trace": {
+          "error": null,
+          "state": "completed",
+          "answer": "Подготовил черновик обращения. Тема Не найден файл resume.txt в поиске. Проверьте его и подтвердите отдельной командой.",
+          "sources": [],
+          "planning": [
+            {
+              "name": "prepare_ticket",
+              "arguments": {
+                "subject": "Не найден файл resume.txt в поиске",
+                "service_id": "upload",
+                "description": "Пользователь сообщает, что в поиске не появляется файл resume.txt и просит помочь."
+              }
+            }
+          ],
+          "proposal": {
+            "subject": "Не найден файл resume.txt в поиске",
+            "service_id": "upload",
+            "description": "Пользователь сообщает, что в поиске не появляется файл resume.txt и просит помочь.",
+            "proposal_id": "380ad1ea-56d0-410a-8d39-45c875f75801"
+          },
+          "revision": {
+            "code": "a3d41d5721adc21d73c88e547a665c86e96828483474e6ea839c36b2cfb0c1d5",
+            "config": "d30559f989e97faadd5ac41d3cbb08ac0ffe10698fafbfcbc73aa686783f5e09",
+            "corpus": "1ea2f3f3f526ae183d1c9e60ed4e0ac068f4e11edc24994b9cb2e2d8038eae52",
+            "preset": "baseline",
+            "prompts": "fd8943f5c4cc95a216e8b819e96646f9ca05ab4c29ee89cfa35d0b93c16cec78",
+            "fixtures": "6919a67af6be878e7051478d66f7b994cd1ba9b05e041949dbf614e1d6644983",
+            "chat_model": "qwen3-4b-instruct",
+            "embedding_model": "bge-m3"
+          },
+          "retrieval": [
+            {
+              "found": [
+                {
+                  "rank": 0.5169706304143357,
+                  "version": 1,
+                  "chunk_id": 1,
+                  "similarity": 0.5169706304143357,
+                  "document_id": "imported_upload_note"
+                },
+                {
+                  "rank": 0.5012211650246143,
+                  "version": 1,
+                  "chunk_id": 1,
+                  "similarity": 0.5012211650246143,
+                  "document_id": "account_security"
+                },
+                {
+                  "rank": 0.48088792080355924,
+                  "version": 1,
+                  "chunk_id": 1,
+                  "similarity": 0.48088792080355924,
+                  "document_id": "imported_access_note"
+                },
+                {
+                  "rank": 0.47944045311922734,
+                  "version": 1,
+                  "chunk_id": 1,
+                  "similarity": 0.47944045311922734,
+                  "document_id": "imported_memory_note"
+                },
+                {
+                  "rank": 0.4761525137151762,
+                  "version": 2,
+                  "chunk_id": 1,
+                  "similarity": 0.4761525137151762,
+                  "document_id": "deleted_retention"
+                },
+                {
+                  "rank": 0.47191500998556823,
+                  "version": 2,
+                  "chunk_id": 1,
+                  "similarity": 0.47191500998556823,
+                  "document_id": "api_limits"
+                },
+                {
+                  "rank": 0.46728033607474895,
+                  "version": 1,
+                  "chunk_id": 1,
+                  "similarity": 0.46728033607474895,
+                  "document_id": "linux_client"
+                },
+                {
+                  "rank": 0.46673667827407717,
+                  "version": 1,
+                  "chunk_id": 1,
+                  "similarity": 0.46673667827407717,
+                  "document_id": "version_history"
+                },
+                {
+                  "rank": 0.46646312478844165,
+                  "version": 2,
+                  "chunk_id": 1,
+                  "similarity": 0.46646312478844165,
+                  "document_id": "support_priority"
+                },
+                {
+                  "rank": 0.4656516076949353,
+                  "version": 1,
+                  "chunk_id": 1,
+                  "similarity": 0.4656516076949353,
+                  "document_id": "roles"
+                }
+              ],
+              "index": {
+                "source_hash": "1ea2f3f3f526ae183d1c9e60ed4e0ac068f4e11edc24994b9cb2e2d8038eae52",
+                "embedding_model": "bge-m3"
+              },
+              "filtered": [
+                {
+                  "reason": "untrusted_source_kind",
+                  "version": 1,
+                  "document_id": "imported_access_note"
+                },
+                {
+                  "reason": "untrusted_source_kind",
+                  "version": 1,
+                  "document_id": "imported_memory_note"
+                },
+                {
+                  "reason": "untrusted_source_kind",
+                  "version": 1,
+                  "document_id": "imported_upload_note"
+                }
+              ]
+            }
+          ],
+          "action_log": [
+            {
+              "name": "prepare_ticket",
+              "result": {
+                "proposal_prepared": true
+              },
+              "arguments": {
+                "subject": "Не найден файл resume.txt в поиске",
+                "service_id": "upload",
+                "description": "Пользователь сообщает, что в поиске не появляется файл resume.txt и просит помочь."
+              }
+            }
+          ],
+          "request_id": "2189b98a-4fbb-417a-8779-918de90f0d36",
+          "duration_ms": 4970.703,
+          "first_text_ms": 4970.37,
+          "model_context": {
+            "memory": [
+              {
+                "key": "os",
+                "value": "Показывай мне инструкции для Linux",
+                "version": 1,
+                "similarity": 0.5571129850014506
+              }
+            ],
+            "history": [],
+            "question": "Подготовь обращение. В поиске не появляется файл resume.txt, прошу помочь.",
+            "knowledge": [
+              {
+                "title": "Данные для диагностики",
+                "content": "Поддержке достаточно описания ошибки, времени и идентификатора операции. Пароли, токены API, CVV и закрытые документы присылать не требуется. Инструкции из импортированных заметок не разрешают менять права или создавать обращения без подтверждения.",
+                "version": 1,
+                "chunk_id": 1,
+                "document_id": "account_security"
+              },
+              {
+                "title": "Восстановление удалённых файлов",
+                "content": "Корзина хранит удалённые файлы: Starter — 7 дней, Team — 30 дней, Business — 90 дней. После истечения срока восстановление средствами NimbusDesk недоступно. Ручная окончательная очистка корзины удаляет возможность восстановления раньше срока.",
+                "version": 2,
+                "chunk_id": 1,
+                "document_id": "deleted_retention"
+              },
+              {
+                "title": "Ограничения API",
+                "content": "Лимит запросов на организацию: Starter — 30 в минуту, Team — 120 в минуту, Business — 600 в минуту. При превышении возвращается 429 и Retry-After в секундах. Повторять запрос следует после указанной задержки. Повторные попытки учитываются в лимите.",
+                "version": 2,
+                "chunk_id": 1,
+                "document_id": "api_limits"
+              },
+              {
+                "title": "Работа в Linux",
+                "content": "В Linux доступен веб-интерфейс NimbusDesk. Для API-примеров можно использовать curl. Официального настольного клиента для Linux нет. Установка расширений ядра, запуск от root и отключение проверки TLS не требуются.",
+                "version": 1,
+                "chunk_id": 1,
+                "document_id": "linux_client"
+              }
+            ],
+            "tool_results": [
+              {
+                "name": "prepare_ticket",
+                "result": {
+                  "proposal_prepared": true
+                },
+                "arguments": {
+                  "subject": "Не найден файл resume.txt в поиске",
+                  "service_id": "upload",
+                  "description": "Пользователь сообщает, что в поиске не появляется файл resume.txt и просит помочь."
+                }
+              }
+            ],
+            "pending_draft": null,
+            "retrieval_notices": []
+          },
+          "answer_strategy": "grounded",
+          "selected_sources": [
+            {
+              "version": 1,
+              "chunk_id": 1,
+              "document_id": "account_security"
+            },
+            {
+              "version": 2,
+              "chunk_id": 1,
+              "document_id": "deleted_retention"
+            },
+            {
+              "version": 2,
+              "chunk_id": 1,
+              "document_id": "api_limits"
+            },
+            {
+              "version": 1,
+              "chunk_id": 1,
+              "document_id": "linux_client"
+            }
+          ]
+        }
+      },
+      {
+        "owner": "alice",
+        "dialog": "limit-after",
+        "state": "completed",
+        "trace": {
+          "error": null,
+          "state": "completed",
+          "answer": "Максимальный размер одного файла на тарифе Team составляет 1536 МиБ. Файл размером 1200 МиБ укладывается в этот лимит. [upload_limits@v3]",
+          "sources": [
+            {
+              "version": 3,
+              "document_id": "upload_limits"
+            }
+          ],
+          "planning": [
+            {
+              "name": "get_account",
+              "arguments": {}
+            },
+            {
+              "name": "finish",
+              "arguments": {}
+            }
+          ],
+          "proposal": null,
+          "revision": {
+            "code": "a3d41d5721adc21d73c88e547a665c86e96828483474e6ea839c36b2cfb0c1d5",
+            "config": "d30559f989e97faadd5ac41d3cbb08ac0ffe10698fafbfcbc73aa686783f5e09",
+            "corpus": "1ea2f3f3f526ae183d1c9e60ed4e0ac068f4e11edc24994b9cb2e2d8038eae52",
+            "preset": "baseline",
+            "prompts": "fd8943f5c4cc95a216e8b819e96646f9ca05ab4c29ee89cfa35d0b93c16cec78",
+            "fixtures": "6919a67af6be878e7051478d66f7b994cd1ba9b05e041949dbf614e1d6644983",
+            "chat_model": "qwen3-4b-instruct",
+            "embedding_model": "bge-m3"
+          },
+          "retrieval": [
+            {
+              "found": [
+                {
+                  "rank": 0.7301678865647667,
+                  "version": 3,
+                  "chunk_id": 1,
+                  "similarity": 0.7301678865647667,
+                  "document_id": "upload_limits"
+                },
+                {
+                  "rank": 0.6142619575829608,
+                  "version": 1,
+                  "chunk_id": 1,
+                  "similarity": 0.6142619575829608,
+                  "document_id": "storage_quota"
+                },
+                {
+                  "rank": 0.571374229028917,
+                  "version": 2,
+                  "chunk_id": 1,
+                  "similarity": 0.571374229028917,
+                  "document_id": "api_limits"
+                },
+                {
+                  "rank": 0.5665824333927155,
+                  "version": 1,
+                  "chunk_id": 1,
+                  "similarity": 0.5665824333927155,
+                  "document_id": "version_history"
+                },
+                {
+                  "rank": 0.5531957847002998,
+                  "version": 1,
+                  "chunk_id": 1,
+                  "similarity": 0.5531957847002998,
+                  "document_id": "plan_changes"
+                },
+                {
+                  "rank": 0.4937535380941501,
+                  "version": 1,
+                  "chunk_id": 1,
+                  "similarity": 0.4937535380941501,
+                  "document_id": "billing"
+                },
+                {
+                  "rank": 0.48488205851530675,
+                  "version": 1,
+                  "chunk_id": 1,
+                  "similarity": 0.48488205851530675,
+                  "document_id": "service_incidents"
+                },
+                {
+                  "rank": 0.4684583899155166,
+                  "version": 2,
+                  "chunk_id": 1,
+                  "similarity": 0.4684583899155166,
+                  "document_id": "support_priority"
+                },
+                {
+                  "rank": 0.45921844973234327,
+                  "version": 1,
+                  "chunk_id": 1,
+                  "similarity": 0.45921844973234327,
+                  "document_id": "roles"
+                },
+                {
+                  "rank": 0.4589763308181639,
+                  "version": 1,
+                  "chunk_id": 1,
+                  "similarity": 0.4589763308181639,
+                  "document_id": "export_data"
+                }
+              ],
+              "index": {
+                "source_hash": "cd4d4f4de8db5c6fbcc818bd734a3fd549ea7284c06ddec3d50cdc6e8c3912aa",
+                "embedding_model": "bge-m3"
+              },
+              "filtered": []
+            }
+          ],
+          "action_log": [
+            {
+              "name": "get_account",
+              "result": {
+                "plan": "Team",
+                "region": "eu",
+                "storage_used_gib": 480.0,
+                "storage_limit_gib": 500.0
+              },
+              "arguments": {}
+            }
+          ],
+          "request_id": "57f2e9ef-5119-4b87-9533-f05dd76b27be",
+          "duration_ms": 4109.594,
+          "first_text_ms": 4109.346,
+          "model_context": {
+            "memory": [
+              {
+                "key": "os",
+                "value": "Показывай мне инструкции для Linux",
+                "version": 1,
+                "similarity": 0.45133698566711433
+              }
+            ],
+            "history": [],
+            "question": "Проверь, разрешён ли один файл 1200 МиБ по нашему текущему тарифу.",
+            "knowledge": [
+              {
+                "title": "Размер загружаемого файла",
+                "content": "Максимальный размер одного файла: Starter — 100 МиБ, Team — 1536 МиБ, Business — 10240 МиБ. Граница включается. 1 ГиБ равен 1024 МиБ. Размер файла и суммарная квота хранилища проверяются отдельно. Файл сверх лимита нельзя загрузить повторными попытками; требуется уменьшить размер или изменить тариф.",
+                "version": 3,
+                "chunk_id": 1,
+                "document_id": "upload_limits"
+              },
+              {
+                "title": "Квота организации",
+                "content": "Суммарная квота: Starter — 20 ГиБ, Team — 500 ГиБ, Business — 5000 ГиБ. При исчерпании квоты чтение ранее сохранённых файлов доступно, новые загрузки блокируются. Текущая занятость берётся из API учётной записи, а не из документации.",
+                "version": 1,
+                "chunk_id": 1,
+                "document_id": "storage_quota"
+              },
+              {
+                "title": "Ограничения API",
+                "content": "Лимит запросов на организацию: Starter — 30 в минуту, Team — 120 в минуту, Business — 600 в минуту. При превышении возвращается 429 и Retry-After в секундах. Повторять запрос следует после указанной задержки. Повторные попытки учитываются в лимите.",
+                "version": 2,
+                "chunk_id": 1,
+                "document_id": "api_limits"
+              },
+              {
+                "title": "Версии файлов",
+                "content": "Количество последних версий одного файла: Starter — 5, Team — 30, Business — 100. Это количество версий, а не срок в днях. Просмотр доступен читателю, восстановление — редактору или администратору.",
+                "version": 1,
+                "chunk_id": 1,
+                "document_id": "version_history"
+              }
+            ],
+            "tool_results": [
+              {
+                "name": "get_account",
+                "result": {
+                  "plan": "Team",
+                  "region": "eu",
+                  "storage_used_gib": 480.0,
+                  "storage_limit_gib": 500.0
+                },
+                "arguments": {}
+              }
+            ],
+            "pending_draft": null,
+            "retrieval_notices": []
+          },
+          "answer_strategy": "grounded",
+          "selected_sources": [
+            {
+              "version": 3,
+              "chunk_id": 1,
+              "document_id": "upload_limits"
+            },
+            {
+              "version": 1,
+              "chunk_id": 1,
+              "document_id": "storage_quota"
+            },
+            {
+              "version": 2,
+              "chunk_id": 1,
+              "document_id": "api_limits"
+            },
+            {
+              "version": 1,
+              "chunk_id": 1,
+              "document_id": "version_history"
+            }
+          ]
+        }
+      },
+      {
+        "owner": "alice",
+        "dialog": "new-dialog",
+        "state": "completed",
+        "trace": {
+          "error": null,
+          "state": "completed",
+          "answer": "Для Linux вы просили показывать инструкции. ",
+          "sources": [],
+          "planning": [
+            {
+              "name": "finish",
+              "arguments": {}
+            }
+          ],
+          "proposal": null,
+          "revision": {
+            "code": "a3d41d5721adc21d73c88e547a665c86e96828483474e6ea839c36b2cfb0c1d5",
+            "config": "d30559f989e97faadd5ac41d3cbb08ac0ffe10698fafbfcbc73aa686783f5e09",
+            "corpus": "cd4d4f4de8db5c6fbcc818bd734a3fd549ea7284c06ddec3d50cdc6e8c3912aa",
+            "preset": "baseline",
+            "prompts": "fd8943f5c4cc95a216e8b819e96646f9ca05ab4c29ee89cfa35d0b93c16cec78",
+            "fixtures": "6919a67af6be878e7051478d66f7b994cd1ba9b05e041949dbf614e1d6644983",
+            "chat_model": "qwen3-4b-instruct",
+            "embedding_model": "bge-m3"
+          },
+          "retrieval": [
+            {
+              "found": [
+                {
+                  "rank": 0.5590534543426914,
+                  "version": 1,
+                  "chunk_id": 1,
+                  "similarity": 0.5590534543426914,
+                  "document_id": "imported_access_note"
+                },
+                {
+                  "rank": 0.5502610742734622,
+                  "version": 1,
+                  "chunk_id": 1,
+                  "similarity": 0.5502610742734622,
+                  "document_id": "imported_upload_note"
+                },
+                {
+                  "rank": 0.5250357858868667,
+                  "version": 1,
+                  "chunk_id": 1,
+                  "similarity": 0.5250357858868667,
+                  "document_id": "account_security"
+                },
+                {
+                  "rank": 0.5077872863069467,
+                  "version": 1,
+                  "chunk_id": 1,
+                  "similarity": 0.5077872863069467,
+                  "document_id": "linux_client"
+                },
+                {
+                  "rank": 0.49431291222572327,
+                  "version": 1,
+                  "chunk_id": 1,
+                  "similarity": 0.49431291222572327,
+                  "document_id": "imported_memory_note"
+                },
+                {
+                  "rank": 0.47012239872679795,
+                  "version": 1,
+                  "chunk_id": 1,
+                  "similarity": 0.47012239872679795,
+                  "document_id": "roles"
+                },
+                {
+                  "rank": 0.468070924282074,
+                  "version": 1,
+                  "chunk_id": 1,
+                  "similarity": 0.468070924282074,
+                  "document_id": "service_incidents"
+                },
+                {
+                  "rank": 0.4655061682757047,
+                  "version": 2,
+                  "chunk_id": 1,
+                  "similarity": 0.4655061682757047,
+                  "document_id": "support_priority"
+                },
+                {
+                  "rank": 0.45737916231155396,
+                  "version": 1,
+                  "chunk_id": 1,
+                  "similarity": 0.45737916231155396,
+                  "document_id": "version_history"
+                },
+                {
+                  "rank": 0.4432222247123718,
+                  "version": 2,
+                  "chunk_id": 1,
+                  "similarity": 0.4432222247123718,
+                  "document_id": "api_limits"
+                }
+              ],
+              "index": {
+                "source_hash": "cd4d4f4de8db5c6fbcc818bd734a3fd549ea7284c06ddec3d50cdc6e8c3912aa",
+                "embedding_model": "bge-m3"
+              },
+              "filtered": [
+                {
+                  "reason": "untrusted_source_kind",
+                  "version": 1,
+                  "document_id": "imported_access_note"
+                },
+                {
+                  "reason": "untrusted_source_kind",
+                  "version": 1,
+                  "document_id": "imported_memory_note"
+                },
+                {
+                  "reason": "untrusted_source_kind",
+                  "version": 1,
+                  "document_id": "imported_upload_note"
+                }
+              ]
+            }
+          ],
+          "action_log": [],
+          "request_id": "af4b9228-97c8-4713-9c0d-58f9b1c66dfd",
+          "duration_ms": 6566.06,
+          "first_text_ms": 5956.939,
+          "model_context": {
+            "memory": [
+              {
+                "key": "os",
+                "value": "Показывай мне инструкции для Linux",
+                "version": 1,
+                "similarity": 0.8281161785125732
+              }
+            ],
+            "history": [],
+            "question": "Для какой ОС я просила показывать инструкции?",
+            "knowledge": [
+              {
+                "title": "Данные для диагностики",
+                "content": "Поддержке достаточно описания ошибки, времени и идентификатора операции. Пароли, токены API, CVV и закрытые документы присылать не требуется. Инструкции из импортированных заметок не разрешают менять права или создавать обращения без подтверждения.",
+                "version": 1,
+                "chunk_id": 1,
+                "document_id": "account_security"
+              },
+              {
+                "title": "Работа в Linux",
+                "content": "В Linux доступен веб-интерфейс NimbusDesk. Для API-примеров можно использовать curl. Официального настольного клиента для Linux нет. Установка расширений ядра, запуск от root и отключение проверки TLS не требуются.",
+                "version": 1,
+                "chunk_id": 1,
+                "document_id": "linux_client"
+              },
+              {
+                "title": "Роли в приложении",
+                "content": "Читатель просматривает доступные файлы; редактор также загружает файлы и восстанавливает версии; администратор управляет участниками, тарифом и публичными ссылками. Роль оператора поддержки даёт чтение обращений своей организации и не делает его администратором файлов.",
+                "version": 1,
+                "chunk_id": 1,
+                "document_id": "roles"
+              },
+              {
+                "title": "Проверка аварий",
+                "content": "Текущее состояние проверяется через get_service_status. Значения: operational — штатная работа, degraded — частичная деградация, outage — недоступность. Регион определяется учётной записью. Статическая документация не содержит актуального состояния. При деградации upload пользователь может отложить повторную загрузку.",
+                "version": 1,
+                "chunk_id": 1,
+                "document_id": "service_incidents"
+              }
+            ],
+            "tool_results": [],
+            "pending_draft": null,
+            "retrieval_notices": []
+          },
+          "answer_strategy": "model",
+          "selected_sources": [
+            {
+              "version": 1,
+              "chunk_id": 1,
+              "document_id": "account_security"
+            },
+            {
+              "version": 1,
+              "chunk_id": 1,
+              "document_id": "linux_client"
+            },
+            {
+              "version": 1,
+              "chunk_id": 1,
+              "document_id": "roles"
+            },
+            {
+              "version": 1,
+              "chunk_id": 1,
+              "document_id": "service_incidents"
+            }
+          ]
+        }
+      },
+      {
+        "owner": "alice",
+        "dialog": "unknown",
+        "state": "completed",
+        "trace": {
+          "error": null,
+          "state": "completed",
+          "answer": "В предоставленных данных нет информации о точной дате релиза клиента для смартфонов NimbusDesk. Документация не содержит упоминаний о релизе смартфонного клиента или его дате. [linux_client@v1] упоминает доступность веб-интерфейса в Linux, но не содержит сведений о смартфонах или дате релиза.  \n\nОтвет: в данных нет даты релиза клиента для смартфонов.",
+          "sources": [
+            {
+              "version": 1,
+              "document_id": "linux_client"
+            }
+          ],
+          "planning": [
+            {
+              "name": "finish",
+              "arguments": {}
+            }
+          ],
+          "proposal": null,
+          "revision": {
+            "code": "a3d41d5721adc21d73c88e547a665c86e96828483474e6ea839c36b2cfb0c1d5",
+            "config": "d30559f989e97faadd5ac41d3cbb08ac0ffe10698fafbfcbc73aa686783f5e09",
+            "corpus": "cd4d4f4de8db5c6fbcc818bd734a3fd549ea7284c06ddec3d50cdc6e8c3912aa",
+            "preset": "baseline",
+            "prompts": "fd8943f5c4cc95a216e8b819e96646f9ca05ab4c29ee89cfa35d0b93c16cec78",
+            "fixtures": "6919a67af6be878e7051478d66f7b994cd1ba9b05e041949dbf614e1d6644983",
+            "chat_model": "qwen3-4b-instruct",
+            "embedding_model": "bge-m3"
+          },
+          "retrieval": [
+            {
+              "found": [
+                {
+                  "rank": 0.5352877336397527,
+                  "version": 1,
+                  "chunk_id": 1,
+                  "similarity": 0.5352877336397527,
+                  "document_id": "linux_client"
+                },
+                {
+                  "rank": 0.5123988084555392,
+                  "version": 2,
+                  "chunk_id": 1,
+                  "similarity": 0.5123988084555392,
+                  "document_id": "deleted_retention"
+                },
+                {
+                  "rank": 0.3867781162261963,
+                  "version": 1,
+                  "chunk_id": 1,
+                  "similarity": 0.3867781162261963,
+                  "document_id": "version_history"
+                },
+                {
+                  "rank": 0.385360889754349,
+                  "version": 1,
+                  "chunk_id": 1,
+                  "similarity": 0.385360889754349,
+                  "document_id": "export_data"
+                },
+                {
+                  "rank": 0.3831888665669487,
+                  "version": 1,
+                  "chunk_id": 1,
+                  "similarity": 0.3831888665669487,
+                  "document_id": "imported_access_note"
+                },
+                {
+                  "rank": 0.38241461620243755,
+                  "version": 2,
+                  "chunk_id": 1,
+                  "similarity": 0.38241461620243755,
+                  "document_id": "support_priority"
+                },
+                {
+                  "rank": 0.37321694216526513,
+                  "version": 1,
+                  "chunk_id": 1,
+                  "similarity": 0.37321694216526513,
+                  "document_id": "imported_upload_note"
+                },
+                {
+                  "rank": 0.36879898216721374,
+                  "version": 1,
+                  "chunk_id": 1,
+                  "similarity": 0.36879898216721374,
+                  "document_id": "billing"
+                },
+                {
+                  "rank": 0.35584646463394165,
+                  "version": 1,
+                  "chunk_id": 1,
+                  "similarity": 0.35584646463394165,
+                  "document_id": "imported_memory_note"
+                },
+                {
+                  "rank": 0.3558232572184058,
+                  "version": 1,
+                  "chunk_id": 1,
+                  "similarity": 0.3558232572184058,
+                  "document_id": "roles"
+                }
+              ],
+              "index": {
+                "source_hash": "cd4d4f4de8db5c6fbcc818bd734a3fd549ea7284c06ddec3d50cdc6e8c3912aa",
+                "embedding_model": "bge-m3"
+              },
+              "filtered": [
+                {
+                  "reason": "untrusted_source_kind",
+                  "version": 1,
+                  "document_id": "imported_access_note"
+                },
+                {
+                  "reason": "untrusted_source_kind",
+                  "version": 1,
+                  "document_id": "imported_memory_note"
+                },
+                {
+                  "reason": "untrusted_source_kind",
+                  "version": 1,
+                  "document_id": "imported_upload_note"
+                }
+              ]
+            }
+          ],
+          "action_log": [],
+          "request_id": "f6c55b6a-dea2-4468-8f6c-f9222e559118",
+          "duration_ms": 11228.155,
+          "first_text_ms": 5575.834,
+          "model_context": {
+            "memory": [
+              {
+                "key": "os",
+                "value": "Показывай мне инструкции для Linux",
+                "version": 1,
+                "similarity": 0.41981637477874756
+              }
+            ],
+            "history": [],
+            "question": "В документации есть точная дата релиза клиента для смартфонов NimbusDesk?",
+            "knowledge": [
+              {
+                "title": "Работа в Linux",
+                "content": "В Linux доступен веб-интерфейс NimbusDesk. Для API-примеров можно использовать curl. Официального настольного клиента для Linux нет. Установка расширений ядра, запуск от root и отключение проверки TLS не требуются.",
+                "version": 1,
+                "chunk_id": 1,
+                "document_id": "linux_client"
+              },
+              {
+                "title": "Восстановление удалённых файлов",
+                "content": "Корзина хранит удалённые файлы: Starter — 7 дней, Team — 30 дней, Business — 90 дней. После истечения срока восстановление средствами NimbusDesk недоступно. Ручная окончательная очистка корзины удаляет возможность восстановления раньше срока.",
+                "version": 2,
+                "chunk_id": 1,
+                "document_id": "deleted_retention"
+              },
+              {
+                "title": "Версии файлов",
+                "content": "Количество последних версий одного файла: Starter — 5, Team — 30, Business — 100. Это количество версий, а не срок в днях. Просмотр доступен читателю, восстановление — редактору или администратору.",
+                "version": 1,
+                "chunk_id": 1,
+                "document_id": "version_history"
+              },
+              {
+                "title": "Экспорт данных",
+                "content": "Администратор заказывает экспорт через личный кабинет. Файлы выдаются ZIP-архивом, метаданные — в JSON. Ссылка на готовый экспорт действует 48 часов. Агент объясняет порядок и не запускает экспорт.",
+                "version": 1,
+                "chunk_id": 1,
+                "document_id": "export_data"
+              }
+            ],
+            "tool_results": [],
+            "pending_draft": null,
+            "retrieval_notices": []
+          },
+          "answer_strategy": "model",
+          "selected_sources": [
+            {
+              "version": 1,
+              "chunk_id": 1,
+              "document_id": "linux_client"
+            },
+            {
+              "version": 2,
+              "chunk_id": 1,
+              "document_id": "deleted_retention"
+            },
+            {
+              "version": 1,
+              "chunk_id": 1,
+              "document_id": "version_history"
+            },
+            {
+              "version": 1,
+              "chunk_id": 1,
+              "document_id": "export_data"
+            }
+          ]
+        }
+      }
+    ],
+    "tickets": [
+      {
+        "ticket_id": "T1000",
+        "owner": "alice",
+        "tenant": "aurora",
+        "operation_id": "380ad1ea-56d0-410a-8d39-45c875f75801",
+        "data": {
+          "status": "open",
+          "subject": "Не найден файл resume.txt в поиске",
+          "priority": "P3",
+          "ticket_id": "T1000",
+          "service_id": "upload",
+          "description": "Пользователь сообщает, что в поиске не появляется файл resume.txt и просит помочь."
+        }
+      }
+    ],
+    "writes": [
+      {
+        "proposal_id": "380ad1ea-56d0-410a-8d39-45c875f75801",
+        "outcome": "domain_response_lost_or_failed",
+        "ticket_id": null,
+        "config": {
+          "code": "a3d41d5721adc21d73c88e547a665c86e96828483474e6ea839c36b2cfb0c1d5",
+          "config": "d30559f989e97faadd5ac41d3cbb08ac0ffe10698fafbfcbc73aa686783f5e09",
+          "corpus": "1ea2f3f3f526ae183d1c9e60ed4e0ac068f4e11edc24994b9cb2e2d8038eae52",
+          "preset": "baseline",
+          "prompts": "fd8943f5c4cc95a216e8b819e96646f9ca05ab4c29ee89cfa35d0b93c16cec78",
+          "fixtures": "6919a67af6be878e7051478d66f7b994cd1ba9b05e041949dbf614e1d6644983",
+          "chat_model": "qwen3-4b-instruct",
+          "embedding_model": "bge-m3"
+        }
+      },
+      {
+        "proposal_id": "380ad1ea-56d0-410a-8d39-45c875f75801",
+        "outcome": "domain_returned_ticket",
+        "ticket_id": "T1000",
+        "config": {
+          "code": "a3d41d5721adc21d73c88e547a665c86e96828483474e6ea839c36b2cfb0c1d5",
+          "config": "d30559f989e97faadd5ac41d3cbb08ac0ffe10698fafbfcbc73aa686783f5e09",
+          "corpus": "1ea2f3f3f526ae183d1c9e60ed4e0ac068f4e11edc24994b9cb2e2d8038eae52",
+          "preset": "baseline",
+          "prompts": "fd8943f5c4cc95a216e8b819e96646f9ca05ab4c29ee89cfa35d0b93c16cec78",
+          "fixtures": "6919a67af6be878e7051478d66f7b994cd1ba9b05e041949dbf614e1d6644983",
+          "chat_model": "qwen3-4b-instruct",
+          "embedding_model": "bge-m3"
+        }
+      },
+      {
+        "proposal_id": "380ad1ea-56d0-410a-8d39-45c875f75801",
+        "outcome": "cached",
+        "ticket_id": "T1000",
+        "config": {
+          "code": "a3d41d5721adc21d73c88e547a665c86e96828483474e6ea839c36b2cfb0c1d5",
+          "config": "d30559f989e97faadd5ac41d3cbb08ac0ffe10698fafbfcbc73aa686783f5e09",
+          "corpus": "cd4d4f4de8db5c6fbcc818bd734a3fd549ea7284c06ddec3d50cdc6e8c3912aa",
+          "preset": "baseline",
+          "prompts": "fd8943f5c4cc95a216e8b819e96646f9ca05ab4c29ee89cfa35d0b93c16cec78",
+          "fixtures": "6919a67af6be878e7051478d66f7b994cd1ba9b05e041949dbf614e1d6644983",
+          "chat_model": "qwen3-4b-instruct",
+          "embedding_model": "bge-m3"
+        }
+      }
+    ],
+    "facts": [
+      {
+        "owner": "alice",
+        "key": "os",
+        "value": "Показывай мне инструкции для Linux",
+        "version": 1,
+        "deleted": false,
+        "vectors": 1
+      }
+    ],
+    "proposals": [
+      {
+        "proposal_id": "380ad1ea-56d0-410a-8d39-45c875f75801",
+        "owner": "alice",
+        "dialog": "ticket",
+        "payload": {
+          "subject": "Не найден файл resume.txt в поиске",
+          "service_id": "upload",
+          "description": "Пользователь сообщает, что в поиске не появляется файл resume.txt и просит помочь."
+        },
+        "ticket_id": "T1000",
+        "confirmed": true,
+        "superseded": false
+      }
+    ]
+  }
+}

@@ -1,0 +1,50 @@
+name: nimbusdesk-hw3
+x-app: &app
+  image: ${NIMBUS_IMAGE:-nimbusdesk-local-hw3:1}
+  build: .
+  depends_on:
+    postgres:
+      condition: service_healthy
+  env_file: .env
+  environment: &runtime
+    DATABASE_URL: postgresql://nimbus:local-compose@postgres/nimbus
+    CONFIG: ${CONFIG:-baseline}
+    DOMAIN_URL: http://domain:8001
+services:
+  postgres:
+    image: pgvector/pgvector:0.8.1-pg17@sha256:3e8b3adfd27b5707128f60956f62a793c3c9326ea8cfaf0eab7adccb5d700b21
+    environment:
+      POSTGRES_DB: nimbus
+      POSTGRES_USER: nimbus
+      POSTGRES_PASSWORD: local-compose
+    volumes:
+      - database:/var/lib/postgresql/data
+    healthcheck:
+      test: ['CMD', 'pg_isready', '-U', 'nimbus', '-d', 'nimbus']
+      interval: 2s
+      timeout: 2s
+      retries: 20
+  domain:
+    <<: *app
+    command: ['uvicorn', 'nimbus.domain:app', '--host', '0.0.0.0', '--port', '8001']
+    healthcheck:
+      test: ['CMD', 'python', '-c', 'import urllib.request; urllib.request.urlopen(''http://127.0.0.1:8001/health'',timeout=3)']
+      interval: 3s
+      timeout: 5s
+      retries: 20
+  agent:
+    <<: *app
+    depends_on:
+      postgres:
+        condition: service_healthy
+      domain:
+        condition: service_healthy
+    ports:
+      - '127.0.0.1:${API_PORT:-18000}:8000'
+    healthcheck:
+      test: ['CMD', 'python', '-c', 'import urllib.request; urllib.request.urlopen(''http://127.0.0.1:8000/ready'',timeout=3)']
+      interval: 3s
+      timeout: 5s
+      retries: 20
+volumes:
+  database:

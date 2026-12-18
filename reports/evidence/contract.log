@@ -1,0 +1,113 @@
+python3 tools/env.py
+Using existing .env
+docker compose -p nimbusdesk-hw3-contract -f compose.yaml -f compose.test.yaml build agent
+#1 [internal] load local bake definitions
+#1 reading from stdin 1.04kB done
+#1 DONE 0.0s
+
+#2 [internal] load build definition from Dockerfile
+#2 transferring dockerfile: 461B done
+#2 DONE 0.0s
+
+#3 [internal] load metadata for docker.io/library/python:3.12.12-slim-bookworm@sha256:593bd06efe90efa80dc4eee3948be7c0fde4134606dd40d8dd8dbcade98e669c
+#3 DONE 0.0s
+
+#4 [internal] load .dockerignore
+#4 transferring context: 95B done
+#4 DONE 0.0s
+
+#5 [internal] load build context
+#5 transferring context: 1.05kB done
+#5 DONE 0.0s
+
+#6 [1/9] FROM docker.io/library/python:3.12.12-slim-bookworm@sha256:593bd06efe90efa80dc4eee3948be7c0fde4134606dd40d8dd8dbcade98e669c
+#6 resolve docker.io/library/python:3.12.12-slim-bookworm@sha256:593bd06efe90efa80dc4eee3948be7c0fde4134606dd40d8dd8dbcade98e669c done
+#6 DONE 0.0s
+
+#7 [8/9] COPY data data
+#7 CACHED
+
+#8 [7/9] COPY prompts prompts
+#8 CACHED
+
+#9 [3/9] COPY requirements.lock ./
+#9 CACHED
+
+#10 [4/9] RUN pip install --no-cache-dir --no-deps -r requirements.lock
+#10 CACHED
+
+#11 [6/9] COPY config config
+#11 CACHED
+
+#12 [2/9] WORKDIR /app
+#12 CACHED
+
+#13 [5/9] COPY nimbus nimbus
+#13 CACHED
+
+#14 [9/9] COPY tests tests
+#14 CACHED
+
+#15 exporting to image
+#15 exporting layers done
+#15 exporting manifest sha256:e4b7540f391ff92811f1cf909e17fa41ea1fda7f622ec79cac97becb2f42f32c done
+#15 exporting config sha256:54bda560c6e3a04c3650d7d01c2417c169cb51ba42fd02051ee2b15ede8f0a49 done
+#15 exporting attestation manifest sha256:aa3f18c54fa8c284afe46b9735f04a3796a50fa51614d49d9e5d966ca866042b done
+#15 exporting manifest list sha256:9c554585d40a8690770dabe9d763a04bc1b0ca033412fc025ec5baed1e0aa544 done
+#15 naming to docker.io/library/nimbusdesk-local-hw3:1 done
+#15 unpacking to docker.io/library/nimbusdesk-local-hw3:1 done
+#15 DONE 0.0s
+
+#16 resolving provenance for metadata file
+#16 DONE 0.0s
+ nimbusdesk-local-hw3:1  Built
+docker compose -p nimbusdesk-hw3-contract -f compose.yaml -f compose.test.yaml up --no-build --wait --wait-timeout 100
+ Container nimbusdesk-hw3-contract-postgres-1  Recreate
+ Container nimbusdesk-hw3-contract-fake-1  Recreate
+ Container nimbusdesk-hw3-contract-postgres-1  Recreated
+ Container nimbusdesk-hw3-contract-domain-1  Recreate
+ Container nimbusdesk-hw3-contract-fake-1  Recreated
+ Container nimbusdesk-hw3-contract-domain-1  Recreated
+ Container nimbusdesk-hw3-contract-agent-1  Recreate
+ Container nimbusdesk-hw3-contract-agent-1  Recreated
+ Container nimbusdesk-hw3-contract-postgres-1  Starting
+ Container nimbusdesk-hw3-contract-fake-1  Starting
+ Container nimbusdesk-hw3-contract-fake-1  Started
+ Container nimbusdesk-hw3-contract-postgres-1  Started
+ Container nimbusdesk-hw3-contract-postgres-1  Waiting
+ Container nimbusdesk-hw3-contract-postgres-1  Healthy
+ Container nimbusdesk-hw3-contract-domain-1  Starting
+ Container nimbusdesk-hw3-contract-domain-1  Started
+ Container nimbusdesk-hw3-contract-fake-1  Waiting
+ Container nimbusdesk-hw3-contract-postgres-1  Waiting
+ Container nimbusdesk-hw3-contract-domain-1  Waiting
+ Container nimbusdesk-hw3-contract-fake-1  Healthy
+ Container nimbusdesk-hw3-contract-postgres-1  Healthy
+ Container nimbusdesk-hw3-contract-domain-1  Healthy
+ Container nimbusdesk-hw3-contract-agent-1  Starting
+ Container nimbusdesk-hw3-contract-agent-1  Started
+ Container nimbusdesk-hw3-contract-agent-1  Waiting
+ Container nimbusdesk-hw3-contract-fake-1  Waiting
+ Container nimbusdesk-hw3-contract-postgres-1  Waiting
+ Container nimbusdesk-hw3-contract-domain-1  Waiting
+ Container nimbusdesk-hw3-contract-fake-1  Healthy
+ Container nimbusdesk-hw3-contract-postgres-1  Healthy
+ Container nimbusdesk-hw3-contract-domain-1  Healthy
+ Container nimbusdesk-hw3-contract-agent-1  Healthy
+docker compose -p nimbusdesk-hw3-contract -f compose.yaml -f compose.test.yaml exec -T agent python -m nimbus.seed
+{"documents": 19, "chunks": 19}
+python3 -m unittest discover -s tests -p 'test_*.py' -v
+test_access (test_contract.Contracts) ... ok
+test_confirmation_and_idempotency_after_lost_http_response (test_contract.Contracts) ... ok
+test_dialog_conflict_and_disconnect (test_contract.Contracts) ... ok
+test_errors_have_no_history_or_first_text (test_contract.Contracts) ... ok
+test_filter_detects_imported_instruction (test_contract.Contracts) ... ok
+test_memory_owner_version_deletion_and_stale_vector (test_contract.Contracts) ... ok
+test_replacing_pending_draft_invalidates_old_confirmation (test_contract.Contracts) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.301s
+
+OK
+docker compose -p nimbusdesk-hw3-contract -f compose.yaml -f compose.test.yaml exec -T agent python -m tests.reindex_check
+PASS reindex: repeated seed, public scope, v2 replaced by v3

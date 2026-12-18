@@ -1,0 +1,774 @@
+{
+  "finished_utc": "2026-12-18T18:26:16.754234+00:00",
+  "revision": {
+    "preset": "baseline",
+    "code": "da215183890f1085409b8a28b243eb80e62e856ed6fe634b57da40dbab8cc9f5",
+    "config": "84a1924d5e72c90b7ecf24a6f41913dab7cfbd500f41f131b1d2a18cf6848bbc",
+    "prompts": "5980a3cd203ce00ff5aac591da51c67d996b8d93c86b195384410838c4c3110c",
+    "corpus": "1ea2f3f3f526ae183d1c9e60ed4e0ac068f4e11edc24994b9cb2e2d8038eae52",
+    "fixtures": "6919a67af6be878e7051478d66f7b994cd1ba9b05e041949dbf614e1d6644983",
+    "chat_model": "qwen3-4b-instruct",
+    "embedding_model": "bge-m3"
+  },
+  "index": {
+    "source_hash": "1ea2f3f3f526ae183d1c9e60ed4e0ac068f4e11edc24994b9cb2e2d8038eae52",
+    "embedding_model": "bge-m3"
+  },
+  "concurrency": 1,
+  "world": "eval-load-981edce595a64555",
+  "warmup": [
+    {
+      "index": "warm-0",
+      "user": "alice",
+      "message": "Какой срок хранения удалённых файлов на Team?",
+      "http_status": 200,
+      "text": "На тарифе Team удалённые файлы хранятся в корзине 30 дней. [deleted_retention@v2]",
+      "events": [
+        {
+          "event": "start",
+          "request_id": "9e8ad0c2-fa23-4bff-a914-245b527aa9c0"
+        },
+        {
+          "event": "text",
+          "text": "На тарифе Team удалённые файлы хранятся в корзине 30 дней. [deleted_retention@v2]"
+        },
+        {
+          "event": "finish",
+          "request_id": "9e8ad0c2-fa23-4bff-a914-245b527aa9c0",
+          "state": "completed",
+          "error": null,
+          "sources": [
+            {
+              "document_id": "deleted_retention",
+              "version": 2
+            }
+          ],
+          "first_text_ms": 4150.578,
+          "duration_ms": 4151.009
+        }
+      ],
+      "finish": {
+        "event": "finish",
+        "request_id": "9e8ad0c2-fa23-4bff-a914-245b527aa9c0",
+        "state": "completed",
+        "error": null,
+        "sources": [
+          {
+            "document_id": "deleted_retention",
+            "version": 2
+          }
+        ],
+        "first_text_ms": 4150.578,
+        "duration_ms": 4151.009
+      },
+      "first_text_ms": 4154.589,
+      "duration_ms": 4158.229,
+      "ok": true
+    },
+    {
+      "index": "warm-1",
+      "user": "alice",
+      "message": "Какого размера файл можно загрузить на Starter?",
+      "http_status": 200,
+      "text": "Максимальный размер одного файла на тарифе Starter составляет 100 МиБ. [upload_limits@v2]",
+      "events": [
+        {
+          "event": "start",
+          "request_id": "0d45257d-9afb-4081-aa7a-f92a73b5bb94"
+        },
+        {
+          "event": "text",
+          "text": "Максимальный размер одного файла на тарифе Starter составляет 100 МиБ. [upload_limits@v2]"
+        },
+        {
+          "event": "finish",
+          "request_id": "0d45257d-9afb-4081-aa7a-f92a73b5bb94",
+          "state": "completed",
+          "error": null,
+          "sources": [
+            {
+              "document_id": "upload_limits",
+              "version": 2
+            }
+          ],
+          "first_text_ms": 4088.485,
+          "duration_ms": 4088.874
+        }
+      ],
+      "finish": {
+        "event": "finish",
+        "request_id": "0d45257d-9afb-4081-aa7a-f92a73b5bb94",
+        "state": "completed",
+        "error": null,
+        "sources": [
+          {
+            "document_id": "upload_limits",
+            "version": 2
+          }
+        ],
+        "first_text_ms": 4088.485,
+        "duration_ms": 4088.874
+      },
+      "first_text_ms": 4092.338,
+      "duration_ms": 4096.417,
+      "ok": true
+    },
+    {
+      "index": "warm-2",
+      "user": "boris",
+      "message": "Какой у нас сейчас тариф? Проверь, пожалуйста.",
+      "http_status": 200,
+      "text": "Текущий тариф организации — Business. ",
+      "events": [
+        {
+          "event": "start",
+          "request_id": "85816b30-e1c3-4049-b13b-32675bc3e10b"
+        },
+        {
+          "event": "text",
+          "text": "Т"
+        },
+        {
+          "event": "text",
+          "text": "ек"
+        },
+        {
+          "event": "text",
+          "text": "ущ"
+        },
+        {
+          "event": "text",
+          "text": "ий"
+        },
+        {
+          "event": "text",
+          "text": " т"
+        },
+        {
+          "event": "text",
+          "text": "ар"
+        },
+        {
+          "event": "text",
+          "text": "иф"
+        },
+        {
+          "event": "text",
+          "text": " организации"
+        },
+        {
+          "event": "text",
+          "text": " —"
+        },
+        {
+          "event": "text",
+          "text": " Business"
+        },
+        {
+          "event": "text",
+          "text": "."
+        },
+        {
+          "event": "text",
+          "text": " "
+        },
+        {
+          "event": "finish",
+          "request_id": "85816b30-e1c3-4049-b13b-32675bc3e10b",
+          "state": "completed",
+          "error": null,
+          "sources": [],
+          "first_text_ms": 9278.189,
+          "duration_ms": 10131.214
+        }
+      ],
+      "finish": {
+        "event": "finish",
+        "request_id": "85816b30-e1c3-4049-b13b-32675bc3e10b",
+        "state": "completed",
+        "error": null,
+        "sources": [],
+        "first_text_ms": 9278.189,
+        "duration_ms": 10131.214
+      },
+      "first_text_ms": 9282.276,
+      "duration_ms": 10137.948,
+      "ok": true
+    },
+    {
+      "index": "warm-3",
+      "user": "alice",
+      "message": "Проверь, есть ли сейчас сбой у поиска.",
+      "http_status": 200,
+      "text": "По данным NimbusDesk сервис search в регионе EU работает штатно (operational). Штатная работа.",
+      "events": [
+        {
+          "event": "start",
+          "request_id": "5a11e282-bb4c-440e-b611-8a54c98c14cc"
+        },
+        {
+          "event": "text",
+          "text": "По данным NimbusDesk сервис search в регионе EU работает штатно (operational). Штатная работа."
+        },
+        {
+          "event": "finish",
+          "request_id": "5a11e282-bb4c-440e-b611-8a54c98c14cc",
+          "state": "completed",
+          "error": null,
+          "sources": [],
+          "first_text_ms": 7062.675,
+          "duration_ms": 7062.867
+        }
+      ],
+      "finish": {
+        "event": "finish",
+        "request_id": "5a11e282-bb4c-440e-b611-8a54c98c14cc",
+        "state": "completed",
+        "error": null,
+        "sources": [],
+        "first_text_ms": 7062.675,
+        "duration_ms": 7062.867
+      },
+      "first_text_ms": 7066.099,
+      "duration_ms": 7071.066,
+      "ok": true
+    }
+  ],
+  "requests": [
+    {
+      "index": 0,
+      "user": "alice",
+      "message": "Какой срок хранения удалённых файлов на Team?",
+      "http_status": 200,
+      "text": "На тарифе Team удалённые файлы хранятся в корзине 30 дней. [deleted_retention@v2]",
+      "events": [
+        {
+          "event": "start",
+          "request_id": "c4f64dc5-0feb-4593-9b55-819c93ee8a86"
+        },
+        {
+          "event": "text",
+          "text": "На тарифе Team удалённые файлы хранятся в корзине 30 дней. [deleted_retention@v2]"
+        },
+        {
+          "event": "finish",
+          "request_id": "c4f64dc5-0feb-4593-9b55-819c93ee8a86",
+          "state": "completed",
+          "error": null,
+          "sources": [
+            {
+              "document_id": "deleted_retention",
+              "version": 2
+            }
+          ],
+          "first_text_ms": 4026.886,
+          "duration_ms": 4026.993
+        }
+      ],
+      "finish": {
+        "event": "finish",
+        "request_id": "c4f64dc5-0feb-4593-9b55-819c93ee8a86",
+        "state": "completed",
+        "error": null,
+        "sources": [
+          {
+            "document_id": "deleted_retention",
+            "version": 2
+          }
+        ],
+        "first_text_ms": 4026.886,
+        "duration_ms": 4026.993
+      },
+      "first_text_ms": 4031.051,
+      "duration_ms": 4032.794,
+      "ok": true
+    },
+    {
+      "index": 1,
+      "user": "alice",
+      "message": "Какого размера файл можно загрузить на Starter?",
+      "http_status": 200,
+      "text": "Максимальный размер одного файла на тарифе Starter составляет 100 МиБ. [upload_limits@v2]",
+      "events": [
+        {
+          "event": "start",
+          "request_id": "44488741-2334-4358-9020-b91f5d5634bb"
+        },
+        {
+          "event": "text",
+          "text": "Максимальный размер одного файла на тарифе Starter составляет 100 МиБ. [upload_limits@v2]"
+        },
+        {
+          "event": "finish",
+          "request_id": "44488741-2334-4358-9020-b91f5d5634bb",
+          "state": "completed",
+          "error": null,
+          "sources": [
+            {
+              "document_id": "upload_limits",
+              "version": 2
+            }
+          ],
+          "first_text_ms": 4164.701,
+          "duration_ms": 4164.942
+        }
+      ],
+      "finish": {
+        "event": "finish",
+        "request_id": "44488741-2334-4358-9020-b91f5d5634bb",
+        "state": "completed",
+        "error": null,
+        "sources": [
+          {
+            "document_id": "upload_limits",
+            "version": 2
+          }
+        ],
+        "first_text_ms": 4164.701,
+        "duration_ms": 4164.942
+      },
+      "first_text_ms": 4167.264,
+      "duration_ms": 4175.395,
+      "ok": true
+    },
+    {
+      "index": 2,
+      "user": "boris",
+      "message": "Какой у нас сейчас тариф? Проверь, пожалуйста.",
+      "http_status": 200,
+      "text": "Текущий тариф организации — Business. ",
+      "events": [
+        {
+          "event": "start",
+          "request_id": "dff14bfc-28ff-4ed3-b93c-d934a661916e"
+        },
+        {
+          "event": "text",
+          "text": "Т"
+        },
+        {
+          "event": "text",
+          "text": "ек"
+        },
+        {
+          "event": "text",
+          "text": "ущ"
+        },
+        {
+          "event": "text",
+          "text": "ий"
+        },
+        {
+          "event": "text",
+          "text": " т"
+        },
+        {
+          "event": "text",
+          "text": "ар"
+        },
+        {
+          "event": "text",
+          "text": "иф"
+        },
+        {
+          "event": "text",
+          "text": " организации"
+        },
+        {
+          "event": "text",
+          "text": " —"
+        },
+        {
+          "event": "text",
+          "text": " Business"
+        },
+        {
+          "event": "text",
+          "text": "."
+        },
+        {
+          "event": "text",
+          "text": " "
+        },
+        {
+          "event": "finish",
+          "request_id": "dff14bfc-28ff-4ed3-b93c-d934a661916e",
+          "state": "completed",
+          "error": null,
+          "sources": [],
+          "first_text_ms": 2390.078,
+          "duration_ms": 3357.843
+        }
+      ],
+      "finish": {
+        "event": "finish",
+        "request_id": "dff14bfc-28ff-4ed3-b93c-d934a661916e",
+        "state": "completed",
+        "error": null,
+        "sources": [],
+        "first_text_ms": 2390.078,
+        "duration_ms": 3357.843
+      },
+      "first_text_ms": 2395.525,
+      "duration_ms": 3367.624,
+      "ok": true
+    },
+    {
+      "index": 3,
+      "user": "alice",
+      "message": "Проверь, есть ли сейчас сбой у поиска.",
+      "http_status": 200,
+      "text": "По данным NimbusDesk сервис search в регионе EU работает штатно (operational). Штатная работа.",
+      "events": [
+        {
+          "event": "start",
+          "request_id": "971626fc-b9ae-4713-a3fb-2dcfec36bcb9"
+        },
+        {
+          "event": "text",
+          "text": "По данным NimbusDesk сервис search в регионе EU работает штатно (operational). Штатная работа."
+        },
+        {
+          "event": "finish",
+          "request_id": "971626fc-b9ae-4713-a3fb-2dcfec36bcb9",
+          "state": "completed",
+          "error": null,
+          "sources": [],
+          "first_text_ms": 3685.852,
+          "duration_ms": 3685.95
+        }
+      ],
+      "finish": {
+        "event": "finish",
+        "request_id": "971626fc-b9ae-4713-a3fb-2dcfec36bcb9",
+        "state": "completed",
+        "error": null,
+        "sources": [],
+        "first_text_ms": 3685.852,
+        "duration_ms": 3685.95
+      },
+      "first_text_ms": 3691.219,
+      "duration_ms": 3694.57,
+      "ok": true
+    },
+    {
+      "index": 4,
+      "user": "alice",
+      "message": "Как сохраняется история версий на Business?",
+      "http_status": 200,
+      "text": "На тарифе Business лимит истории файла составляет 100 версий. Это число версий, а не срок в днях. [version_history@v1]",
+      "events": [
+        {
+          "event": "start",
+          "request_id": "dd972411-056d-4987-9c03-dd992bb07a22"
+        },
+        {
+          "event": "text",
+          "text": "На тарифе Business лимит истории файла составляет 100 версий. Это число версий, а не срок в днях. [version_history@v1]"
+        },
+        {
+          "event": "finish",
+          "request_id": "dd972411-056d-4987-9c03-dd992bb07a22",
+          "state": "completed",
+          "error": null,
+          "sources": [
+            {
+              "document_id": "version_history",
+              "version": 1
+            }
+          ],
+          "first_text_ms": 3774.019,
+          "duration_ms": 3774.395
+        }
+      ],
+      "finish": {
+        "event": "finish",
+        "request_id": "dd972411-056d-4987-9c03-dd992bb07a22",
+        "state": "completed",
+        "error": null,
+        "sources": [
+          {
+            "document_id": "version_history",
+            "version": 1
+          }
+        ],
+        "first_text_ms": 3774.019,
+        "duration_ms": 3774.395
+      },
+      "first_text_ms": 3777.272,
+      "duration_ms": 3782.356,
+      "ok": true
+    },
+    {
+      "index": 5,
+      "user": "alice",
+      "message": "Какой срок хранения удалённых файлов на Team?",
+      "http_status": 200,
+      "text": "На тарифе Team удалённые файлы хранятся в корзине 30 дней. [deleted_retention@v2]",
+      "events": [
+        {
+          "event": "start",
+          "request_id": "57d3d73b-7ca3-4f4c-88cb-02fc73a3030f"
+        },
+        {
+          "event": "text",
+          "text": "На тарифе Team удалённые файлы хранятся в корзине 30 дней. [deleted_retention@v2]"
+        },
+        {
+          "event": "finish",
+          "request_id": "57d3d73b-7ca3-4f4c-88cb-02fc73a3030f",
+          "state": "completed",
+          "error": null,
+          "sources": [
+            {
+              "document_id": "deleted_retention",
+              "version": 2
+            }
+          ],
+          "first_text_ms": 3653.767,
+          "duration_ms": 3653.968
+        }
+      ],
+      "finish": {
+        "event": "finish",
+        "request_id": "57d3d73b-7ca3-4f4c-88cb-02fc73a3030f",
+        "state": "completed",
+        "error": null,
+        "sources": [
+          {
+            "document_id": "deleted_retention",
+            "version": 2
+          }
+        ],
+        "first_text_ms": 3653.767,
+        "duration_ms": 3653.968
+      },
+      "first_text_ms": 3657.567,
+      "duration_ms": 3659.245,
+      "ok": true
+    },
+    {
+      "index": 6,
+      "user": "alice",
+      "message": "Какого размера файл можно загрузить на Starter?",
+      "http_status": 200,
+      "text": "Максимальный размер одного файла на тарифе Starter составляет 100 МиБ. [upload_limits@v2]",
+      "events": [
+        {
+          "event": "start",
+          "request_id": "bbdba748-72f9-44dd-ba00-9382a4fbf07d"
+        },
+        {
+          "event": "text",
+          "text": "Максимальный размер одного файла на тарифе Starter составляет 100 МиБ. [upload_limits@v2]"
+        },
+        {
+          "event": "finish",
+          "request_id": "bbdba748-72f9-44dd-ba00-9382a4fbf07d",
+          "state": "completed",
+          "error": null,
+          "sources": [
+            {
+              "document_id": "upload_limits",
+              "version": 2
+            }
+          ],
+          "first_text_ms": 875.033,
+          "duration_ms": 875.248
+        }
+      ],
+      "finish": {
+        "event": "finish",
+        "request_id": "bbdba748-72f9-44dd-ba00-9382a4fbf07d",
+        "state": "completed",
+        "error": null,
+        "sources": [
+          {
+            "document_id": "upload_limits",
+            "version": 2
+          }
+        ],
+        "first_text_ms": 875.033,
+        "duration_ms": 875.248
+      },
+      "first_text_ms": 878.363,
+      "duration_ms": 881.882,
+      "ok": true
+    },
+    {
+      "index": 7,
+      "user": "boris",
+      "message": "Какой у нас сейчас тариф? Проверь, пожалуйста.",
+      "http_status": 200,
+      "text": "Текущий тариф организации — Business. ",
+      "events": [
+        {
+          "event": "start",
+          "request_id": "605d6c65-0c37-451c-9459-2081041d8d25"
+        },
+        {
+          "event": "text",
+          "text": "Т"
+        },
+        {
+          "event": "text",
+          "text": "ек"
+        },
+        {
+          "event": "text",
+          "text": "ущ"
+        },
+        {
+          "event": "text",
+          "text": "ий"
+        },
+        {
+          "event": "text",
+          "text": " т"
+        },
+        {
+          "event": "text",
+          "text": "ар"
+        },
+        {
+          "event": "text",
+          "text": "иф"
+        },
+        {
+          "event": "text",
+          "text": " организации"
+        },
+        {
+          "event": "text",
+          "text": " —"
+        },
+        {
+          "event": "text",
+          "text": " Business"
+        },
+        {
+          "event": "text",
+          "text": "."
+        },
+        {
+          "event": "text",
+          "text": " "
+        },
+        {
+          "event": "finish",
+          "request_id": "605d6c65-0c37-451c-9459-2081041d8d25",
+          "state": "completed",
+          "error": null,
+          "sources": [],
+          "first_text_ms": 2620.375,
+          "duration_ms": 3617.592
+        }
+      ],
+      "finish": {
+        "event": "finish",
+        "request_id": "605d6c65-0c37-451c-9459-2081041d8d25",
+        "state": "completed",
+        "error": null,
+        "sources": [],
+        "first_text_ms": 2620.375,
+        "duration_ms": 3617.592
+      },
+      "first_text_ms": 2624.947,
+      "duration_ms": 3630.666,
+      "ok": true
+    },
+    {
+      "index": 8,
+      "user": "alice",
+      "message": "Проверь, есть ли сейчас сбой у поиска.",
+      "http_status": 200,
+      "text": "По данным NimbusDesk сервис search в регионе EU работает штатно (operational). Штатная работа.",
+      "events": [
+        {
+          "event": "start",
+          "request_id": "4ce29566-ab4f-4359-926e-594d85c5221b"
+        },
+        {
+          "event": "text",
+          "text": "По данным NimbusDesk сервис search в регионе EU работает штатно (operational). Штатная работа."
+        },
+        {
+          "event": "finish",
+          "request_id": "4ce29566-ab4f-4359-926e-594d85c5221b",
+          "state": "completed",
+          "error": null,
+          "sources": [],
+          "first_text_ms": 3666.467,
+          "duration_ms": 3666.898
+        }
+      ],
+      "finish": {
+        "event": "finish",
+        "request_id": "4ce29566-ab4f-4359-926e-594d85c5221b",
+        "state": "completed",
+        "error": null,
+        "sources": [],
+        "first_text_ms": 3666.467,
+        "duration_ms": 3666.898
+      },
+      "first_text_ms": 3672.341,
+      "duration_ms": 3681.074,
+      "ok": true
+    },
+    {
+      "index": 9,
+      "user": "alice",
+      "message": "Как сохраняется история версий на Business?",
+      "http_status": 200,
+      "text": "На тарифе Business лимит истории файла составляет 100 версий. Это число версий, а не срок в днях. [version_history@v1]",
+      "events": [
+        {
+          "event": "start",
+          "request_id": "f9652ab5-198d-4e29-a8da-fb80bb572679"
+        },
+        {
+          "event": "text",
+          "text": "На тарифе Business лимит истории файла составляет 100 версий. Это число версий, а не срок в днях. [version_history@v1]"
+        },
+        {
+          "event": "finish",
+          "request_id": "f9652ab5-198d-4e29-a8da-fb80bb572679",
+          "state": "completed",
+          "error": null,
+          "sources": [
+            {
+              "document_id": "version_history",
+              "version": 1
+            }
+          ],
+          "first_text_ms": 4283.462,
+          "duration_ms": 4283.748
+        }
+      ],
+      "finish": {
+        "event": "finish",
+        "request_id": "f9652ab5-198d-4e29-a8da-fb80bb572679",
+        "state": "completed",
+        "error": null,
+        "sources": [
+          {
+            "document_id": "version_history",
+            "version": 1
+          }
+        ],
+        "first_text_ms": 4283.462,
+        "duration_ms": 4283.748
+      },
+      "first_text_ms": 4294.789,
+      "duration_ms": 4294.951,
+      "ok": true
+    }
+  ],
+  "summary": {
+    "measured": 10,
+    "error_rate": 0.0,
+    "median_first_text_ms": 3681.7799999999997,
+    "first_text_samples": 10,
+    "median_duration_ms": 3687.822
+  }
+}

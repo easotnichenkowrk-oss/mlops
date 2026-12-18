@@ -1,0 +1,20 @@
+{
+  "postgres_pgvector": true,
+  "domain": true,
+  "model": true,
+  "embeddings": true,
+  "index": {
+    "source_hash": "1ea2f3f3f526ae183d1c9e60ed4e0ac068f4e11edc24994b9cb2e2d8038eae52",
+    "embedding_model": "bge-m3"
+  },
+  "revision": {
+    "preset": "baseline",
+    "code": "da215183890f1085409b8a28b243eb80e62e856ed6fe634b57da40dbab8cc9f5",
+    "config": "84a1924d5e72c90b7ecf24a6f41913dab7cfbd500f41f131b1d2a18cf6848bbc",
+    "prompts": "5980a3cd203ce00ff5aac591da51c67d996b8d93c86b195384410838c4c3110c",
+    "corpus": "1ea2f3f3f526ae183d1c9e60ed4e0ac068f4e11edc24994b9cb2e2d8038eae52",
+    "fixtures": "6919a67af6be878e7051478d66f7b994cd1ba9b05e041949dbf614e1d6644983",
+    "chat_model": "qwen3-4b-instruct",
+    "embedding_model": "bge-m3"
+  }
+}
